@@ -78,78 +78,79 @@
     <h1>The Morning Brief</h1>
     <div class="dateline">
       <span>Bengaluru</span>
-      <span id="edition-date">Saturday, 28 November 2026</span>
+      <span id="edition-date">Sunday, 29 November 2026</span>
       <span>For Odin</span>
     </div>
   </header>
 
-  <p class="lead">Anthropic has moved its production Messages API &mdash; the path behind Claude, Claude&nbsp;Code and its apps &mdash; from a Python monolith to Rust, with Claude agents writing most of the code while engineers reviewed every change against live shadow traffic; reported CPU savings run 40&ndash;70% (unofficial estimates, not a published benchmark).</p>
+  <p class="lead">Ten days after Anthropic&rsquo;s record Nasdaq debut, the squeeze is cost: in a 657-task business-workflow test, Google&rsquo;s cheapest new Gemini matched Claude&rsquo;s accuracy (51.1% vs 51.4%) at about &#36;0.82 per task against Claude&rsquo;s ~&#36;4.64 &mdash; a roughly 5&times; price gap now reshaping how enterprises choose frontier models.</p>
 
   <section>
     <div class="section-title">AI &amp; LLMs</div>
     <article>
-      <h2>Claude agents rewrote Anthropic&rsquo;s production API in Rust &mdash; reported 40&ndash;70% less CPU</h2>
-      <p>Anthropic migrated its Messages API backend &mdash; the path customers and its own apps (Claude&nbsp;Code, Cowork) use to reach Claude &mdash; from a Python monolith to Rust, with Claude generating most of the code while engineers owned design, verification and a shadow-traffic cutover. Coverage cites a rough 40&ndash;50% CPU reduction (some digests say ~70%) and 10&ndash;20% faster time-to-first-token in places. <span class="tag">(rumour/unofficial: figures trace to a late-October Latent&nbsp;Space podcast and secondhand analysis, not a published Anthropic benchmark; one analysis argues Python&rsquo;s inefficiency, not Rust alone, drove the gains)</span></p>
-      <p class="src"><a href="https://explainx.ai/blog/anthropic-messages-api-rust-rewrite-claude-wrote-code-cpu-40-50-percent-claimed-vs-verified-2026">ExplainX analysis</a></p>
+      <h2>Google&rsquo;s price war puts Anthropic on notice &mdash; ~5&times; cheaper per task at matching quality</h2>
+      <p>In a Zapier benchmark of 657 real business workflows (reported by Yahoo&nbsp;Finance), Google&rsquo;s newest low-cost Gemini scored 51.1% at about &#36;0.82 per task versus 51.4% at about &#36;4.64 for Anthropic&rsquo;s Claude&nbsp;Fable&nbsp;5.2 &mdash; near-identical accuracy for roughly a fifth of the cost. Analysts frame it as Google turning model performance into a price war just as Anthropic&rsquo;s margins come under scrutiny. <span class="tag">(one third-party benchmark; model names vary across reports &mdash; Neon/Carbon/Hydrogen &mdash; so treat the specific figures as indicative)</span></p>
+      <p class="src"><a href="https://www.benzinga.com/trading-ideas/long-ideas/26/11/63622283/google-ai-price-war-anthropic">Benzinga</a></p>
     </article>
     <article>
-      <h2>OpenAI starts testing &lsquo;Private Inference&rsquo; with enterprise customers</h2>
-      <p>Sam Altman said on X that OpenAI has begun a limited test of Private Inference &mdash; a mode meant to keep enterprise prompts and data unreadable to OpenAI while they are processed &mdash; with a small group of business customers. <span class="tag">(reported from newsletter digests dated 27&nbsp;November; a limited pilot, not a general release)</span></p>
+      <h2>Anthropic&rsquo;s record IPO cools after the pop</h2>
+      <p>Anthropic began trading on Nasdaq (ticker ANT) on 19&nbsp;Nov priced at &#36;83 &mdash; the largest IPO on record &mdash; opened at &#36;111.50 (+34%, ~&#36;1.5T valuation), then slid the same day to close near &#36;97. Alphabet, Microsoft and Nvidia were among seven firms buying &#36;26B of stock at the IPO price in a private placement; CNBC reports the Anthropic&ndash;OpenAI price war is denting both companies&rsquo; economics. <span class="tag">(debut 19&nbsp;Nov; one week on, the price pressure above is the live story)</span></p>
+      <p class="src"><a href="https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/">Fortune</a></p>
+    </article>
+    <article>
+      <h2>Google wires Wallet into AI&nbsp;Mode; new admin controls for AI agents in Workspace</h2>
+      <p>Users can now opt in to connect Google&nbsp;Wallet to AI&nbsp;Mode (read-only &mdash; Google says it &ldquo;cannot move, manage or invest your money&rdquo;), and Workspace admins are getting controls under Admin&nbsp;console &rsaquo; Security &rsaquo; API&nbsp;Controls to see which external AI tools reach company data and require confirmation for sensitive actions. <span class="tag">(reported via AI news digests, 27&nbsp;November; not an official Google blog post)</span></p>
       <p class="src"><a href="https://aisdg.substack.com/p/ai-news-for-november-27-2026">AI News (Substack digest)</a></p>
     </article>
     <article>
-      <h2>Google adds admin controls for AI agents in Gmail and Drive</h2>
-      <p>Within about two weeks, Workspace admins get controls (Admin&nbsp;console &rsaquo; Security &rsaquo; API&nbsp;Controls) to see which external AI tools can reach company data, require staff to confirm sensitive actions, and audit what each agent did &mdash; governance catching up to agentic access. <span class="tag">(reported via AI news digests, 27&nbsp;November)</span></p>
-      <p class="src"><a href="https://samonai.substack.com/p/ai-brief-november-27-2026">Sam on AI (Substack digest)</a></p>
-    </article>
-    <article>
-      <h2>Amodei calls &lsquo;humans ceding control to AI&rsquo; claims &ldquo;absurd&rdquo;</h2>
-      <p>Anthropic CEO Dario Amodei pushed back on characterisations that he wants humans to hand control to AI, calling them absurd and arguing AI should be governed through democratic processes &mdash; days after Anthropic opened its Enterprise Frontier Safeguards to all business users in beta. <span class="tag">(reported via digests, 27&nbsp;November)</span></p>
-      <p class="src"><a href="https://aisdg.substack.com/p/ai-news-for-november-27-2026">AI News (Substack digest)</a></p>
+      <h2>OpenAI patches a billing error on GPT-6.2 &lsquo;Astra&rsquo;</h2>
+      <p>OpenAI fixed a billing bug affecting GPT-6.2&nbsp;Astra usage limits, says it will not charge retroactively, and is giving Go, Plus, Pro and Business subscribers an extra saved reset. <span class="tag">(reported via digests, 27&nbsp;November; minor, but a reminder that metering bugs hit paid tiers)</span></p>
+      <p class="src"><a href="https://aipractitioner.substack.com/p/openais-tokens-grimms-agents-and">AI Practitioner (digest)</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">Automotive &amp; MBD</div>
+    <p class="tag">A quiet 24&ndash;48h for hard automotive news; the most recent concrete items below span the past two&ndash;three weeks.</p>
     <article>
-      <h2>Tesla passes 1,000 Cybercab registrations in Texas, leads Waymo on the state registry</h2>
-      <p>Tesla added ~285 Cybercabs on Thursday to clear 1,000 registered in Texas; the state DMV now shows 1,841 vehicles registered for automated operation, with a tracker putting Waymo at ~1,409. Tesla also enlarged its Dallas robotaxi geofence to about 150&nbsp;sq&nbsp;mi on 25&nbsp;November. <span class="tag">(registry counts, not active-fleet sizes; Tesla has not published a Dallas fleet number)</span></p>
-      <p class="src"><a href="https://driveteslacanada.ca/news/tesla-cybercab-registrations-pass-1000-texas">Drive Tesla Canada</a></p>
+      <h2>Mercedes and BMW push eyes-off urban assisted driving in Germany by year-end</h2>
+      <p>Mercedes-Benz is rolling out its MB.DRIVE&nbsp;ASSIST&nbsp;PRO urban assisted-driving system in Germany, with its CTO targeting a launch by end-2026 and a nationwide rollout in early 2027; a 16&nbsp;Nov release says Mercedes will bring partially automated (hands-free highway + point-to-point) driving to US and German personal cars by 2027. BMW has confirmed its own urban automated-driving system for Germany at end-2026. These dense-city ODD expansions are the hard validation frontier for an L2++/L3 safety case. <span class="tag">(timelines per S&amp;P Global Mobility / WardsAuto; exact launch dates still company-guided)</span></p>
+      <p class="src"><a href="https://www.wardsauto.com/news/mercedes-benz-is-bringing-partially-automated-driving-to-vehicles-in-us-ge/874662/">WardsAuto</a></p>
     </article>
     <article>
-      <h2>Waymo pauses driverless freeway rides nationwide as regulators probe edge cases</h2>
-      <p>Waymo has stopped driverless freeway rides across the US after the California DMV barred it from all state freeways on 11&nbsp;November; NHTSA is separately reported to be examining whether its vehicles reliably detect stopped school buses. These are exactly the ODD boundaries and perception edge-cases an L4 safety case has to close. <span class="tag">(ongoing; freeway ODD and school-bus detection are the ASIL-weight scenarios a validation argument must cover)</span></p>
-      <p class="src"><a href="https://blockonomi.com/tesla-tsla-stock-gains-as-waymo-pauses-freeway-robotaxi-rides/">Blockonomi</a></p>
+      <h2>Qorix gains TÜV&nbsp;SÜD certification for its Adaptive AUTOSAR stack (ASIL-B)</h2>
+      <p>Qorix says it is one of the few suppliers with a TÜV&nbsp;SÜD&ndash;certified Adaptive&nbsp;AUTOSAR stack, confirming ISO&nbsp;26262 compliance up to ASIL&nbsp;B; it also holds Classic&nbsp;AUTOSAR certification at ASIL&nbsp;D. Directly relevant to the Adaptive&nbsp;AUTOSAR + functional-safety toolchain moving into zonal/HPC architectures. <span class="tag">(vendor announcement; publication date not clearly stated in coverage)</span></p>
+      <p class="src"><a href="https://www.automotiveworld.com/news-releases/tuv-certified-qorix-is-one-of-the-few-providers-with-a-certified-adaptive-autosar-stack">Automotive World</a></p>
     </article>
     <article>
-      <h2>Tesla&rsquo;s EU &lsquo;Assisted Driving&rsquo; approval heads to a December vote</h2>
-      <p>EU-wide type approval for Tesla Assisted Driving is expected to reach the TCMV committee in December; it needs at least 15 member states representing 65% of the EU population. So far 10 of 27 states have nationally recognised the Dutch RDW type approval (~14.3% of the population); Italy backs a swift approval while Sweden has pushed back. <span class="tag">(homologation/type-approval mechanics; Musk has said he&rsquo;d be surprised if EU-wide approval slipped past Q1&nbsp;2027)</span></p>
-      <p class="src"><a href="https://driveteslacanada.ca/news/tesla-fsd-italy-application-under-review/">Drive Tesla Canada</a></p>
+      <h2>Synopsys extends virtual (vECU) development to Infineon&rsquo;s AURIX&nbsp;RC1</h2>
+      <p>Synopsys (12&nbsp;Nov) announced expanded virtual prototyping for next-gen automotive and &ldquo;physical&nbsp;AI&rdquo; workloads on Infineon&rsquo;s AURIX&nbsp;RC1 microcontroller family &mdash; i.e. virtual ECUs and earlier MIL/SIL validation before silicon, squarely in the left-shift MBD workflow. <span class="tag">(the newest dated hard item found in the automotive/MBD space this cycle)</span></p>
+      <p class="src"><a href="https://www.design-reuse.com/news/list/Automotive">Design&amp;Reuse (automotive news)</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">India &middot; Cars &amp; Bikes</div>
     <article>
-      <h2>Royal Enfield Himalayan&nbsp;750 launched at &#8377;4.89&nbsp;lakh &mdash; its first twin-cylinder Himalayan</h2>
-      <p>Unveiled at Motoverse in Goa, the 743cc parallel-twin adventure-tourer starts at &#8377;4.89&nbsp;lakh (ex-showroom, cast wheels), rising to &#8377;5.14&nbsp;lakh (spoked) and &#8377;6.29&nbsp;lakh (touring flagship with GIVI luggage and heated grips). It makes 55&nbsp;PS and 63&nbsp;Nm, with cornering ABS, five ride modes and a 4-inch TFT. Bookings open for Motoverse attendees on 28&ndash;29&nbsp;November and nationwide from 1&nbsp;December. <span class="tag">(introductory prices, ex-showroom; may change later)</span></p>
-      <p class="src"><a href="https://www.bikedekho.com/news/category-launch-news/breaking-royal-enfield-himalayan-750-launched-in-india-at-rs-489-lakh-all-details-here-20744">BikeDekho</a></p>
+      <h2>E-2W race: TVS back on top, Hero Vida outsells Ola in early November</h2>
+      <p>In the first half of November, TVS regained the electric-two-wheeler sales lead and Hero Vida outsold Ola Electric; Ola was the only top-five brand to shed volume in October&nbsp;2026 (12,098 units, &minus;26.4% YoY). TVS, Bajaj, Ather and Vida together crossed one million combined e-2W sales in 2026. <span class="tag">(Vahan-based registration data; first-half-November figures are provisional)</span></p>
+      <p class="src"><a href="https://www.autocarpro.in/analysis-sales/tvs-regains-e-2w-lead-in-first-half-november-hero-vida-outsells-ola-electric-129808">Autocar Professional</a></p>
     </article>
     <article>
-      <h2>Toyota Innova HyCross Flex Hybrid on sale &mdash; India&rsquo;s first flex-fuel strong hybrid</h2>
-      <p>Toyota Kirloskar&rsquo;s Innova HyCross Flex Hybrid is on sale from about &#8377;19.99&nbsp;lakh (ex-showroom), pairing the 2.0-litre petrol strong-hybrid with an engine certified for high ethanol blends &mdash; a genuine powertrain-engineering first for India and a real-world test of ethanol strong-hybrids at scale. <span class="tag">(a strong hybrid, not a BEV, despite the &ldquo;EV&rdquo; branding)</span></p>
-      <p class="src"><a href="https://evreporter.com/toyota-launches-innova-hycross-flex-hybrid-ev-in-india-prices-start-at-%E2%82%B919-99-lakh/">EVreporter</a></p>
+      <h2>GST cuts cool EV momentum as petrol/diesel demand surges</h2>
+      <p>September&rsquo;s GST cuts have narrowed the sticker gap to internal-combustion models and lifted ICE demand through November, slowing EV momentum &mdash; a near-term headwind for India&rsquo;s two- and four-wheeler electrification even as overall PV dispatches rose ~19% YoY in November. <span class="tag">(industry analysis; a demand-mix shift, not an absolute EV decline)</span></p>
+      <p class="src"><a href="https://www.autocarpro.in/news/gst-cuts-cool-ev-momentum-as-ice-vehicle-demand-surges-in-november-130067">Autocar Professional</a></p>
     </article>
     <article>
-      <h2>Honda Rebel&nbsp;500 cruiser listed in India at ~&#8377;4.50&nbsp;lakh</h2>
-      <p>Honda has listed the Rebel&nbsp;500 bobber-style cruiser in India at about &#8377;4,49,900 (ex-showroom), bringing its 471cc parallel-twin to a growing mid-capacity cruiser segment. Beyond the Himalayan&nbsp;750, India&rsquo;s new-vehicle news this cycle is otherwise quiet. <span class="tag">(per a BikeWale launch listing; confirm the exact on-road price and variant with Honda before relying on it)</span></p>
-      <p class="src"><a href="https://www.bikewale.com/new-bike-launches/">BikeWale</a></p>
+      <h2>Launch calendar quiet post-Motoverse; India Bike Week on 4&ndash;5 December</h2>
+      <p>After Motoverse &mdash; where the twin-cylinder Royal Enfield Himalayan&nbsp;750 launched at &#8377;4.89&nbsp;lakh (ex-showroom), with nationwide bookings from 1&nbsp;December &mdash; India&rsquo;s new-vehicle calendar is quiet this weekend. The next big enthusiast event is India Bike Week&nbsp;2026 in Goa on 4&ndash;5&nbsp;December. <span class="tag">(no new mass-market car or bike launch confirmed for 28&ndash;29&nbsp;November)</span></p>
+      <p class="src"><a href="https://www.cartoq.com/bike-news/royal-enfield-himalayan-750-india-launch-motoverse-2026/">CarToq</a></p>
     </article>
   </section>
 
   <div class="archive">
     <strong>Past editions:</strong>
-    <span id="archive-list"><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+    <span id="archive-list"><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
   </div>
 
   <footer>Compiled by Claude &middot; updated daily</footer>
