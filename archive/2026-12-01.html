@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Tuesday, 1 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">Anthropic is braking on purpose: on 30&nbsp;November Dario Amodei said pretraining of the next frontier Claude slips from November to January, and that Anthropic will wait 14&nbsp;days between training a new model and letting it help build its successor &mdash; a first concrete limit on recursive self-improvement, even at the cost of its lead.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Anthropic delays its next frontier model to January and adds a 14-day &lsquo;cooling&rsquo; gap</h2>
+      <p>On 30&nbsp;November, Dario&nbsp;Amodei said Anthropic is pushing pretraining of its next frontier model from November to January to tighten security and alignment, and will impose a 14-day waiting period between training a new model and using it to help build future models &mdash; framed as a first step to prevent full recursive self-improvement. <span class="tag">(official company statement; Anthropic concedes it is giving up part of its model lead)</span></p>
+      <p class="src"><a href="https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology">Al Jazeera</a></p>
+    </article>
+    <article>
+      <h2>OpenAI&rsquo;s GPT-6 models land in Google Cloud&rsquo;s model garden</h2>
+      <p>GPT-6&nbsp;Astra, GPT-6.1&nbsp;Sol and GPT-6&nbsp;Luna are rolling out in private preview to select enterprise customers on Google&nbsp;Cloud, with general availability guided for the &ldquo;coming weeks&rdquo; &mdash; two frontier rivals now distributing through the same cloud. <span class="tag">(official; still private preview, not GA)</span></p>
+      <p class="src"><a href="https://openai.com/index/openai-models-google-cloud/">OpenAI</a></p>
+    </article>
+    <article>
+      <h2>Anthropic says Claude now writes more than 80% of its merged code</h2>
+      <p>Anthropic reports that Claude authors over 80% of the code it merges internally &mdash; a concrete marker of how far agentic coding has moved inside the labs themselves, and context for the pacing debate above. <span class="tag">(company-reported figure; not independently audited)</span></p>
+      <p class="src"><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-now-writes-more-than-80-percent-of-its-merged-code">Tom&rsquo;s Hardware</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>Waymo pulled off California freeways; ~3,900-robotaxi recall over construction zones</h2>
+      <p>On 11&nbsp;November the California&nbsp;DMV barred Waymo from operating or testing driverless cars on freeways after a 5&nbsp;November incident where three vehicles entered an active construction closure on US-101 near Burlingame, calling it an &ldquo;imminent hazard&rdquo;; Waymo voluntarily paused driverless freeway rides nationwide, tied to a recall of ~3,900 vehicles. A sharp real-world lesson in SOTIF / perception edge-cases and AV validation. <span class="tag">(regulatory action and NHTSA-filed recall; Waymo says no injuries or collisions)</span></p>
+      <p class="src"><a href="https://fortune.com/2026/11/18/waymo-driverless-freeway-ban-california-nationwide/">Fortune</a></p>
+    </article>
+    <article>
+      <h2>MathWorks pushes embedded AI onto ECUs; Simulink Copilot in R2026a</h2>
+      <p>Directly relevant to MBD work: a 17&nbsp;November MathWorks webinar covered deploying trained AI models onto automotive ECUs via Simulink Hardware&nbsp;Support&nbsp;Packages (one model reused across targets), building on R2026a&rsquo;s generative-AI Simulink&nbsp;Copilot and Polyspace&nbsp;Copilot for model design and embedded code analysis. <span class="tag">(vendor material; R2026a shipped 27&nbsp;April 2026)</span></p>
+      <p class="src"><a href="https://www.mathworks.com/company/newsroom/matlab-and-simulink-release-2026a-features-new-generative-ai-powered-simulink-copilot-that-enhances-design-and-development-workflows-for-engineered-systems.html">MathWorks</a></p>
+    </article>
+    <article>
+      <h2>Elektrobit and Microchip ship a pre-integrated AUTOSAR stack</h2>
+      <p>Elektrobit&rsquo;s AUTOSAR software and tooling come pre-integrated with Microchip&rsquo;s automotive microprocessor platforms, aimed at cutting integration effort for OEMs and Tier&nbsp;1s. <span class="tag">(dated 15&nbsp;October; included for relevance &mdash; hard automotive news was quiet over the past 24&ndash;48h)</span></p>
+      <p class="src"><a href="https://www.elektrobit.com/newsroom/">Elektrobit newsroom</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>India&rsquo;s e-2W market hits a record 2.23 lakh in October; TVS extends its lead</h2>
+      <p>October actuals: a record 2.23&nbsp;lakh electric two-wheelers, led by TVS at ~60,429 units (27% share, +94.7% YoY), Bajaj&nbsp;Chetak 49,126, Ather 31,833 (+5.3%) and Ola down ~26% to ~12,096. Autocar expects November to push toward 2.5&nbsp;lakh on festive demand, with TVS tipped to cross 5&nbsp;lakh total two-wheelers in a month for the first time. <span class="tag">(Vahan-based October data; November figures still projections)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/indian-e-two-wheeler-sales-crosses-a-record-223-lakh-units-in-october-441190">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>India Bike Week this week; Himalayan 750 bookings open today</h2>
+      <p>India&nbsp;Bike&nbsp;Week&nbsp;2026 runs 4&ndash;5&nbsp;December at Panchgani, Maharashtra. It follows Royal&nbsp;Enfield&rsquo;s Motoverse (27&ndash;29&nbsp;November, Goa), where the twin-cylinder Himalayan&nbsp;750 launched from &#8377;4.89&nbsp;lakh (ex-showroom) &mdash; public bookings open today, 1&nbsp;December. <span class="tag">(official event and launch; delivery timelines TBC)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/india-bike-week-2026-dates-announced-440613">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>December SUV slate: Tata Safari EV and Mahindra XUV.e9 among those expected</h2>
+      <p>Aggregator calendars list the Tata&nbsp;Safari&nbsp;EV (~&#8377;30&ndash;35&nbsp;lakh) and Mahindra&nbsp;XUV.e9 (~&#8377;22&ndash;28&nbsp;lakh ex-showroom) in the late-2026 window, alongside the Toyota&nbsp;Fortuner&nbsp;Legender. <span class="tag">(rumour/expected &mdash; dates and prices are tentative aggregator estimates, not OEM-confirmed)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
