@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Thursday, 3 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">Claude goes on-premises: at AWS re:Invent on 2&nbsp;December, AWS and Anthropic said enterprises can for the first time run Claude &mdash; Opus, Sonnet, Haiku and Fable &mdash; inside their own data centres via AWS AI&nbsp;Factories, served through Amazon Bedrock, alongside a preview of Claude Managed Agents for Bedrock.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>AWS and Anthropic put Claude inside customers&rsquo; own data centres</h2>
+      <p>At AWS re:Invent on 2&nbsp;December, AWS said enterprises can for the first time run Anthropic&rsquo;s Claude models &mdash; Opus, Sonnet, Haiku and Fable &mdash; on-premises through AWS AI&nbsp;Factories, which place AWS-managed hardware (NVIDIA accelerators plus Trainium) inside a customer&rsquo;s own facility and serve inference via Amazon Bedrock. AWS also previewed Claude Managed Agents for Bedrock &mdash; a ready-made runtime for Claude as an autonomous worker, operated by AWS rather than Anthropic. The pitch is aimed at sovereign, government and large-enterprise customers whose data can&rsquo;t leave their walls. <span class="tag">(official; announced at re:Invent, Managed Agents in preview)</span></p>
+      <p class="src"><a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents">About Amazon (AWS)</a></p>
+    </article>
+    <article>
+      <h2>Google adds an opt-out so your Search history isn&rsquo;t used to train its AI</h2>
+      <p>Per a 1&nbsp;December AI roundup, Google reversed course and is introducing a separate control that lets users keep their Google Search history while opting it out of training future generative-AI models. Separately, Gemini API paid-tier input prices rose from 1&nbsp;December as introductory pricing ended. <span class="tag">(single-source aggregator &mdash; verify against Google&rsquo;s official blog)</span></p>
+      <p class="src"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/">The Neuron (daily digest)</a></p>
+    </article>
+    <article>
+      <h2>OpenAI ships GPT-Live-1.1 to its API and countersues Apple</h2>
+      <p>The same 1&ndash;2&nbsp;December roundup reports OpenAI added a GPT-Live-1.1 model to its API and filed a countersuit against Apple alleging trade-secret theft and interference with its hardware suppliers; OpenAI also floated shared industry safety standards for keeping humans in control as systems scale. <span class="tag">(single-source; treat as unconfirmed pending official filings/blog)</span></p>
+      <p class="src"><a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/">The Neuron (daily digest)</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>VinFast scales up in-house ADAS and AI, with Autobrains and NVIDIA</h2>
+      <p>Reported 2&nbsp;December: VinFast is expanding its own software and ADAS engineering. Its VF&nbsp;8 is the first VinFast model with an in-house ADAS stack &mdash; highway assist, adaptive cruise, lane-keeping and automatic emergency braking &mdash; built on Autobrains&rsquo; &ldquo;agentic&rdquo; AI perception software running on NVIDIA compute. A marker of a volume OEM internalising the ADAS software stack rather than buying it whole. <span class="tag">(trade press; company claims unverified)</span></p>
+      <p class="src"><a href="https://afma.org.au/vietnam-vinfast-announces-expansion-plans-for-ai-adas">AfMA</a></p>
+    </article>
+    <article>
+      <h2>Kodiak publishes its 2026 safety self-assessment ahead of a driverless highway launch</h2>
+      <p>On 1&nbsp;December autonomous-trucking firm Kodiak released its 2026 Voluntary Safety Self-Assessment as it prepares to start unsupervised (no-one-in-cab) long-haul runs before year-end, initially hauling IKEA freight on the Dallas&ndash;Houston corridor. Its internal &ldquo;Autonomy Readiness Measure&rdquo; &mdash; how complete its safety case is &mdash; stood at 96% at end-September, with highway-speed safety the main remaining gap; the work leans on probabilistic risk assessment and simulation. Worth a read for anyone building ISO&nbsp;26262-style safety cases. <span class="tag">(official VSSA; ARM is a self-reported metric, not a regulatory finding)</span></p>
+      <p class="src"><a href="https://www.globenewswire.com/news-release/2026/12/01/3412928/0/en/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year.html">GlobeNewswire</a></p>
+    </article>
+    <article>
+      <h2>Quiet 24&ndash;48h for pure AUTOSAR / functional-safety newsflow</h2>
+      <p>Little broke in the last day or two specifically on Classic/Adaptive AUTOSAR or ISO&nbsp;26262 tooling. The most recent notable item remains AUTOSAR&rsquo;s open CAPI&nbsp;1.0 reference implementation of the Adaptive Platform (source plus code generators), positioned for software- and &ldquo;AI-defined&rdquo; vehicles; the Elektrobit&ndash;Microchip pre-integrated AUTOSAR MCAL tie-up dates to mid-October. <span class="tag">(context, not breaking news)</span></p>
+      <p class="src"><a href="https://www.autosar.org/news-events/detail/capi-release-10-is-here">AUTOSAR</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Honda debuts the India-built &ldquo;0 Alpha&rdquo; electric SUV in New Delhi</h2>
+      <p>Honda unveiled its &ldquo;0 series&rdquo; Alpha midsize electric SUV in New Delhi on 2&nbsp;December &mdash; an India-built EV Honda plans to export to Asia and Europe, and its first ground-up EV for the market. It squares up against the Mahindra&nbsp;BE&nbsp;6, Tata&nbsp;Sierra&nbsp;EV and Hyundai&nbsp;Creta&nbsp;Electric. Official price, battery and range weren&rsquo;t confirmed in early coverage; estimates cluster around &#8377;16&ndash;25&nbsp;lakh. <span class="tag">(debut confirmed; price/specs are estimates, not official)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/cars/honda/alpha">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>JSW Motors enters India&rsquo;s car market with the Combat PHEV this week</h2>
+      <p>JSW&nbsp;Motors &mdash; the group&rsquo;s new passenger-vehicle brand &mdash; launches its first model, the rugged Combat plug-in-hybrid SUV (based on the Chery&nbsp;Jetour&nbsp;T2), in India around 3&ndash;4&nbsp;December. Reports cite a combined range near 1,200&nbsp;km and an expected &#8377;30&ndash;50&nbsp;lakh (ex-showroom) price, to be confirmed at launch. <span class="tag">(brand debut imminent; exact date and price unconfirmed)</span></p>
+      <p class="src"><a href="https://www.cartoq.com/car-news/jsw-combat-phev-launch-price-specs/">CarToq</a></p>
+    </article>
+    <article>
+      <h2>India Bike Week this Thu&ndash;Fri; Royal Enfield Himalayan 750 bookings now open</h2>
+      <p>India&nbsp;Bike&nbsp;Week&nbsp;2026 runs 4&ndash;5&nbsp;December at Panchgani, Maharashtra, with the India debut of Italjet&rsquo;s Dragster scooters and the Harley-Davidson&nbsp;X350T expected on the floor. Royal&nbsp;Enfield opened bookings for the twin-cylinder Himalayan&nbsp;750 (from &#8377;4.89&nbsp;lakh ex-showroom) on 1&nbsp;December. <span class="tag">(event and Himalayan&nbsp;750 booking official; debut line-up per event previews)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/india-bike-week-2026-dates-announced-440613">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Volkswagen Virtus facelift due 11 December</h2>
+      <p>Volkswagen&rsquo;s Virtus sedan is in line for its first major update since the 2022 launch, with a facelift slated for 11&nbsp;December per India launch calendars. <span class="tag">(date per aggregator calendars &mdash; not yet OEM-confirmed)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
