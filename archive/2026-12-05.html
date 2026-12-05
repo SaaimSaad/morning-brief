@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Saturday, 5 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">The OEM autonomy race is the throughline today: Rivian hosts its second Autonomy &amp; AI&nbsp;Day on 9&nbsp;December (in-house silicon, point-to-point hands-off) and Mercedes&rsquo; point-to-point MB.Drive Assist Pro begins California early access this month &mdash; even as the industry admits ISO&nbsp;26262 was built for fixed-function hardware and AI perception resists the formal verification a safety case needs.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Report of an OpenAI revenue miss triggers a fresh AI selloff</h2>
+      <p>AI-linked stocks slid on 4&nbsp;December after reports that OpenAI is tracking behind its internal Q4 revenue targets. For scale, a Benzinga write-up cites Anthropic Q3 revenue near &#36;17&nbsp;billion against OpenAI&rsquo;s roughly &#36;10&nbsp;billion &mdash; the gap the market is now re-pricing. OpenAI has previously dismissed similar reports as &ldquo;clickbait.&rdquo; <span class="tag">(reported, not company-confirmed; revenue figures are third-party estimates and vary by source)</span></p>
+      <p class="src"><a href="https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/12/04/plus-reported-openai-slowdown-fuels-fresh-selloff/">Washington Post</a></p>
+    </article>
+    <article>
+      <h2>Google tops Anthropic in OpenRouter model spend for the first time in 2026</h2>
+      <p>OpenRouter data showed Google&rsquo;s models crossing 50% of combined Google+Anthropic user spend on 29&nbsp;November (~51.5% vs 48.5%) &mdash; the first time this year, after Google sat near 20% earlier in the month. OpenRouter cautioned against over-reading one day of spend on one platform; by other measures Anthropic still leads, with one estimate putting it at ~55% of US enterprise LLM-API spend versus ~9% for Google. <span class="tag">(single-day aggregator metric, not a user/token count &mdash; directional, not decisive)</span></p>
+      <p class="src"><a href="https://thenewstack.io/google-overtakes-anthropic-openrouter/">The New Stack</a></p>
+    </article>
+    <article>
+      <h2>Quiet 24&ndash;48h for new frontier model releases</h2>
+      <p>No major foundation-model launch broke in the last day or two. Google DeepMind&rsquo;s live-audio page now lists &ldquo;Gemini&nbsp;3.8&nbsp;Live&rdquo; variants with no launch date or details attached, and the fallout from Anthropic&rsquo;s late-November lattice-cryptography result (assessed as theoretical, not a live threat) continues. <span class="tag">(the 3.8 reference is undated and unconfirmed &mdash; treat as rumour pending an official release)</span></p>
+      <p class="src"><a href="https://deepmind.google/models/gemini-audio/live-dialogue/">Google DeepMind</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>Rivian&rsquo;s second Autonomy &amp; AI&nbsp;Day lands 9 December</h2>
+      <p>Rivian livestreams its event at 10am&nbsp;PT on 9&nbsp;December, expected to update point-to-point assisted driving and the hardware for hands-off/eyes-off operation. The 2025 debut unveiled an in-house AI chip and a Gen&nbsp;3 compute platform (ACM3 + LiDAR, now in validation) due to ship on R2 from end-2026, plus the Autonomy+ subscription at &#36;2,500 one-time or &#36;49.99/month. The watch item is how cheaply the stack can reach the lower-priced R2 &mdash; a direct example of an OEM owning its autonomy silicon and software. <span class="tag">(event confirmed; 2026 announcements not yet made)</span></p>
+      <p class="src"><a href="https://rivian.com/events/autonomy-and-ai-day">Rivian</a></p>
+    </article>
+    <article>
+      <h2>Mercedes-Benz opens California early access for point-to-point MB.Drive Assist&nbsp;Pro</h2>
+      <p>Mercedes&rsquo; point-to-point ADAS, MB.Drive Assist&nbsp;Pro, begins an early-access program in select California cities in December 2026 ahead of a wider US rollout &mdash; a mainstream OEM pushing hands-off assisted driving toward production, with all the homologation and functional-safety argument that implies. <span class="tag">(per autonomous-vehicle trade coverage; city list and exact dates limited)</span></p>
+      <p class="src"><a href="https://www.autoconnectedcar.com/2026/11/autonomous-self-driving-vehicle-news-mercedes-benz-tier-iv-aeye-rivian-sonatus-forvia-hella/">AutoConnectedCar</a></p>
+    </article>
+    <article>
+      <h2>Aptiv debuts a next-gen ADAS platform that drops the HD map</h2>
+      <p>On 24&nbsp;November Aptiv introduced a next-generation ADAS platform built around AI-driven perception and decision-making that, it says, removes the need for an HD map. For an MBD engineer it is a concrete case of learned perception moving into the series-production stack &mdash; and of the verification problem that creates. <span class="tag">(supplier announcement; production timing not detailed)</span></p>
+      <p class="src"><a href="https://www.just-auto.com/newsletters/aptiv-introduces-new-adas-platform">just-auto</a></p>
+    </article>
+    <article>
+      <h2>The SDV-vs-ISO&nbsp;26262 squeeze gets stated plainly</h2>
+      <p>Industry analysis keeps sharpening the core tension of Odin&rsquo;s field: ISO&nbsp;26262 was designed for vehicles whose functions are fixed in hardware at production, which software-defined vehicles and OTA updates break; AI perception models resist conventional formal verification; and maintaining traceability and safety-case evidence by hand cannot keep pace with SDV development, forcing automation of the evidence work itself. <span class="tag">(analysis/interview context, not breaking news &mdash; but squarely on-topic for MBD + FuSa)</span></p>
+      <p class="src"><a href="https://arxiv.org/pdf/2605.30001">arXiv: The Rise of the Software-Defined Vehicle</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Mahindra XEV&nbsp;9e Sporteq launches 8 December</h2>
+      <p>Mahindra launches a Sporteq version of its XEV&nbsp;9e electric SUV on 8&nbsp;December &mdash; its second Sporteq after the BE&nbsp;6 Sporteq (August 2026). Reports point to a larger ~70&nbsp;kWh battery and the Sporteq software suite, with OTA updates reaching existing BE&nbsp;6, XEV&nbsp;9e and XEV&nbsp;9S owners in phases from January&nbsp;2027. The current XEV&nbsp;9e spans &#8377;21.90&ndash;30.50&nbsp;lakh (ex-showroom); Sporteq pricing is not yet confirmed. <span class="tag">(launch date widely reported; battery, trim and price are reports/expectations, not official)</span></p>
+      <p class="src"><a href="https://www.evfy.in/news/mahindra-xev-9e-sporteq-set-for-december-8-india-launch-heres-what-we-know-so-far">EVFY</a></p>
+    </article>
+    <article>
+      <h2>Ola S1Z deliveries begin this month; Ather readies a budget &ldquo;Konarc&rdquo;</h2>
+      <p>Ola Electric&rsquo;s utility-focused S1Z, launched at an introductory &#8377;79,999, starts deliveries of its 3.1&nbsp;kWh variant in December (5.1&nbsp;kWh from March&nbsp;2027), using an LFP &ldquo;Bharat Cell&rdquo; pack. It lands just as rival Ather is set to reveal an affordable scooter, the Konarc. <span class="tag">(S1Z launch and delivery timing confirmed; Ather Konarc timing per reports)</span></p>
+      <p class="src"><a href="https://yourstory.com/2026/08/ola-electric-launches-s1z-deliveries-begin-december">YourStory</a></p>
+    </article>
+    <article>
+      <h2>India&rsquo;s electric two-wheeler market up 53% H1; Hero surges, Ola slips</h2>
+      <p>Electric two-wheeler registrations rose 53.3% year-on-year to 970,993 units in the first half of 2026. Hero MotoCorp more than tripled to 106,019 units (10.9% share), while Ola Electric&rsquo;s registrations fell 44.1%, cutting its share to 6.8% &mdash; a sharp reshuffling of the leaderboard. <span class="tag">(H1&nbsp;2026 registration data per industry reporting)</span></p>
+      <p class="src"><a href="https://www.outlookbusiness.com/story/news/tvs-bajaj-hero-and-ather-power-ev-boom-ola-electric-loses-more-ground">Outlook Business</a></p>
+    </article>
+    <article>
+      <h2>Volkswagen Virtus facelift due 11 December</h2>
+      <p>VW&rsquo;s Virtus sedan gets its first comprehensive update since its June&nbsp;2022 India launch on 11&nbsp;December &mdash; one of the few confirmed price launches on this month&rsquo;s India calendar. <span class="tag">(date per launch calendars &mdash; a confirmed price launch)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
