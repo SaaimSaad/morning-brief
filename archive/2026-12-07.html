@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Monday, 7 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">Hands-free driving is going mainstream and in-house: Ford will make its Latitude&nbsp;AI highway assist standard hardware on the &#36;28,350 Fathom pickup, Tesla has begun pushing its Assisted Driving software over the air to cars in China, and Waymo signed a multiyear deal to move its self-driving compute onto AMD silicon &mdash; OEMs owning the stack, not buying it.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Amazon ships Ergo, its first open-weight model, at 1.1 trillion parameters</h2>
+      <p>At re:Invent on 1&nbsp;December Amazon released Ergo, a mixture-of-experts model with 1.1&nbsp;trillion total parameters and 55&nbsp;billion active per token, a 1M-token context, and downloadable weights on Bedrock and Hugging&nbsp;Face. It is tuned for its own Trainium3 chips (claimed up to 2,200&nbsp;tokens/sec) and priced at &#36;1 / &#36;3 per million input/output tokens. Coding and agent benchmarks are Amazon&rsquo;s own. <span class="tag">(vendor-reported performance, not yet independently verified)</span></p>
+      <p class="src"><a href="https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips">VentureBeat</a></p>
+    </article>
+    <article>
+      <h2>Cognition (Devin) raises &#36;3B+ at a &#36;78B valuation</h2>
+      <p>On 3&nbsp;December Cognition, maker of the Devin coding agent, said it had raised more than &#36;3&nbsp;billion at a &#36;78&nbsp;billion valuation &mdash; up from &#36;48&nbsp;billion in September. The company says its annualised revenue run-rate has grown from roughly &#36;900&nbsp;million then to over &#36;1.4&nbsp;billion now. A concrete datapoint on how fast money is flowing to AI that writes and ships code.</p>
+      <p class="src"><a href="https://cognition.com/blog/cognition-at-78b">Cognition</a></p>
+    </article>
+    <article>
+      <h2>MiniMax M4 targets non-Nvidia Chinese silicon</h2>
+      <p>Chinese lab MiniMax launched M4 on 3&nbsp;December: a natively multimodal MoE with 2.74&nbsp;trillion total parameters, 66&nbsp;billion active per token and a 1M-token context, available now via API with weights promised &ldquo;soon.&rdquo; Notably it is optimised for domestic accelerators (Huawei Ascend&nbsp;950DT, T-Head Zhenwu) rather than Nvidia &mdash; a signal of how the China stack is decoupling. <span class="tag">(total-parameter figure varies 2.74T&ndash;3T across early reports)</span></p>
+      <p class="src"><a href="https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/">TechNode</a></p>
+    </article>
+    <article>
+      <h2>Frontier model releases stay quiet</h2>
+      <p>No new flagship model from OpenAI, Google or Anthropic landed over the weekend; Anthropic&rsquo;s next frontier model remains paused (pretraining pushed to January under Amodei&rsquo;s self-imposed pacing). The week&rsquo;s real AI action was in funding (Cognition) and Chinese open-weight models (MiniMax, plus Amazon&rsquo;s Ergo).</p>
+      <p class="src"><a href="https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology">Al Jazeera</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>Ford makes Latitude&nbsp;AI hands-free hardware standard on the &#36;28,350 Fathom</h2>
+      <p>On 3&nbsp;December Ford confirmed its 2027 Fathom midsize electric pickup (from &#36;28,350, before a &#36;1,595 destination fee) will ship with the hands-free highway sensor suite &mdash; six cameras and four radars &mdash; as standard. The system is built by Latitude&nbsp;AI, Ford&rsquo;s in-house driver-assist subsidiary; subscription pricing for activation is still TBD, and an eyes-off capability is targeted for 2028. Hands-free assist reaching a sub-&#36;30k vehicle is a concrete democratisation datapoint for anyone building ADAS. <span class="tag">(on sale early 2027; activation price not yet set)</span></p>
+      <p class="src"><a href="https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/">Electrek</a></p>
+    </article>
+    <article>
+      <h2>Tesla begins Assisted Driving rollout in China</h2>
+      <p>On the evening of 4&nbsp;December Tesla started pushing its FSD-based &ldquo;Tesla Assisted Driving&rdquo; software over the air to owners in mainland China in batches, limited to AI4-hardware Model&nbsp;3/Y/S/X built from 2023 onward. It remains a Level&nbsp;2 supervised system (priced around &yen;64,000), and Tesla has not confirmed this batch rollout equals full regulatory clearance. A separate EU type-approval vote is reportedly set for 15&nbsp;December. <span class="tag">(scope of the rollout disputed; some owners report they cannot yet see it)</span></p>
+      <p class="src"><a href="https://technode.com/2026/12/04/tesla-begins-fsd-based-assisted-driving-rollout-in-china/">TechNode</a></p>
+    </article>
+    <article>
+      <h2>Waymo moves its self-driving compute to AMD</h2>
+      <p>Waymo signed a multiyear partnership (reported 2&nbsp;December) to use AMD embedded computing for its autonomous platform, running perception, planning and real-time vehicle control on Waymo&rsquo;s own software stack &mdash; a notable shift away from the Nvidia-default AV compute story. Context: last month California&rsquo;s DMV barred Waymo from the state&rsquo;s freeways, citing an &ldquo;imminent hazard.&rdquo;</p>
+      <p class="src"><a href="https://www.just-auto.com/newsletters/waymo-signs-multiyear-amd-deal">just-auto</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Mahindra XEV&nbsp;9e Sporteq launches tomorrow (8&nbsp;December)</h2>
+      <p>Mahindra launches the XEV&nbsp;9e Sporteq on 8&nbsp;December &mdash; its second Sporteq-badged EV after the BE&nbsp;6 Sporteq (from &#8377;19.45&nbsp;lakh in August). Reports point to a larger 70&nbsp;kWh pack and software additions (Google&nbsp;Gemini, personalised profiles, in-car gaming); Mahindra says Sporteq features will reach existing BE&nbsp;6 / XEV&nbsp;9e / XEV&nbsp;9S owners via OTA from January&nbsp;2027. Price not yet announced. <span class="tag">(battery and feature list unconfirmed pre-launch)</span></p>
+      <p class="src"><a href="https://www.evfy.in/news/mahindra-xev-9e-sporteq-set-for-december-8-india-launch-heres-what-we-know-so-far">EVFY</a></p>
+    </article>
+    <article>
+      <h2>Mahindra raises SUV and EV prices up to 3.5% from 1 January 2027</h2>
+      <p>Announced 3&nbsp;December: Mahindra will lift prices across its range &mdash; including the born-electric BE&nbsp;6, XEV&nbsp;9e and XEV&nbsp;9S plus the XUV&nbsp;3XO&nbsp;EV, and its ICE SUVs &mdash; by up to 3.5% (weighted average ~1.5%), blaming higher commodity costs. It is the first revision to reach the BE&nbsp;6 and XEV&nbsp;9e; per-model amounts are not yet detailed. Worth noting if a purchase is on the near horizon.</p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/mahindra-cars-to-become-pricier-from-january-2027-441498">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Italjet enters India with the Dragster scooter line</h2>
+      <p>Italian brand Italjet made its India debut at India Bike Week (4&ndash;5&nbsp;December), confirming the sporty Dragster&nbsp;300, 459 and 700 for the market, with deliveries expected from Q2&nbsp;2027. A rare new premium two-wheeler entrant in a market otherwise dominated by commuter and EV launches. <span class="tag">(India prices not yet announced)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/italjet-dragster-lineup-debut-at-eicma-2026-441215">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>

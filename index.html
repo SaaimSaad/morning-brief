@@ -78,83 +78,78 @@
     <h1>The Morning Brief</h1>
     <div class="dateline">
       <span>Bengaluru</span>
-      <span id="edition-date">Sunday, 6 December 2026</span>
+      <span id="edition-date">Monday, 7 December 2026</span>
       <span>For Odin</span>
     </div>
   </header>
 
-  <p class="lead">Driver-assist is quietly reaching production across every segment today: Honda ships Level&nbsp;2 ADAS in a sub-&#8377;19&nbsp;lakh India-built EV, Tesla&rsquo;s hands-off system is tipped for Europe-wide approval this month, and Embotech says its software has now driven more than a million autonomous vehicle movements inside BMW&rsquo;s plants.</p>
+  <p class="lead">Hands-free driving is going mainstream and in-house: Ford will make its Latitude&nbsp;AI highway assist standard hardware on the &#36;28,350 Fathom pickup, Tesla has begun pushing its Assisted Driving software over the air to cars in China, and Waymo signed a multiyear deal to move its self-driving compute onto AMD silicon &mdash; OEMs owning the stack, not buying it.</p>
 
   <section>
     <div class="section-title">AI &amp; LLMs</div>
     <article>
-      <h2>Google ships Gemini 4 Live real-time audio models</h2>
-      <p>Google DeepMind released Gemini&nbsp;4&nbsp;Live and Gemini&nbsp;4&nbsp;Live&nbsp;Translate on 2&nbsp;December &mdash; two low-latency speech-to-speech models rolling out across Google AI&nbsp;Studio, the Gemini Live API and consumer apps. It followed on 3&nbsp;December with MedGemma&nbsp;2, an open healthcare model in a 26B mixture-of-experts variant for hospital servers and a smaller E4B variant for on-device use.</p>
-      <p class="src"><a href="https://ashutoshai.com/ai-compass/2026/12/02/">AI Compass</a></p>
+      <h2>Amazon ships Ergo, its first open-weight model, at 1.1 trillion parameters</h2>
+      <p>At re:Invent on 1&nbsp;December Amazon released Ergo, a mixture-of-experts model with 1.1&nbsp;trillion total parameters and 55&nbsp;billion active per token, a 1M-token context, and downloadable weights on Bedrock and Hugging&nbsp;Face. It is tuned for its own Trainium3 chips (claimed up to 2,200&nbsp;tokens/sec) and priced at &#36;1 / &#36;3 per million input/output tokens. Coding and agent benchmarks are Amazon&rsquo;s own. <span class="tag">(vendor-reported performance, not yet independently verified)</span></p>
+      <p class="src"><a href="https://venturebeat.com/ai/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips">VentureBeat</a></p>
     </article>
     <article>
-      <h2>Anthropic folds Claude Science into the main app and expands agent tooling</h2>
-      <p>On 2&nbsp;December Anthropic began rolling Claude&nbsp;Science into Claude on web and desktop for Pro, Max and Ultra plans, retiring the standalone app (usable to 16&nbsp;December; 8&nbsp;January for Enterprise). On the developer side it brought Claude Managed Agents to beta on Amazon Bedrock (1&nbsp;December) and shipped a Terraform provider for platform resources (3&nbsp;December) &mdash; plumbing for teams wiring agents into production.</p>
-      <p class="src"><a href="https://www.ventureatlas.org/news/2026-12-02-anthropic-claude-science-in-claude">Venture Atlas</a></p>
+      <h2>Cognition (Devin) raises &#36;3B+ at a &#36;78B valuation</h2>
+      <p>On 3&nbsp;December Cognition, maker of the Devin coding agent, said it had raised more than &#36;3&nbsp;billion at a &#36;78&nbsp;billion valuation &mdash; up from &#36;48&nbsp;billion in September. The company says its annualised revenue run-rate has grown from roughly &#36;900&nbsp;million then to over &#36;1.4&nbsp;billion now. A concrete datapoint on how fast money is flowing to AI that writes and ships code.</p>
+      <p class="src"><a href="https://cognition.com/blog/cognition-at-78b">Cognition</a></p>
     </article>
     <article>
-      <h2>OpenAI opens &ldquo;Dots&rdquo; proactive assistants to all ChatGPT Plus users</h2>
-      <p>OpenAI rolled its Dots proactive background assistants &mdash; first shown in September &mdash; to ChatGPT Plus subscribers worldwide on 2&nbsp;December. Separately, weekly industry roundups report OpenAI is tracking roughly 20% below its internal revenue forecast, with annualised revenue stalled near &#36;50&nbsp;billion, blaming a weak GPT-6.2 launch. <span class="tag">(the revenue shortfall is third-party reporting, not company-confirmed)</span></p>
-      <p class="src"><a href="https://ashutoshai.com/ai-compass/2026/12/02/">AI Compass</a></p>
+      <h2>MiniMax M4 targets non-Nvidia Chinese silicon</h2>
+      <p>Chinese lab MiniMax launched M4 on 3&nbsp;December: a natively multimodal MoE with 2.74&nbsp;trillion total parameters, 66&nbsp;billion active per token and a 1M-token context, available now via API with weights promised &ldquo;soon.&rdquo; Notably it is optimised for domestic accelerators (Huawei Ascend&nbsp;950DT, T-Head Zhenwu) rather than Nvidia &mdash; a signal of how the China stack is decoupling. <span class="tag">(total-parameter figure varies 2.74T&ndash;3T across early reports)</span></p>
+      <p class="src"><a href="https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/">TechNode</a></p>
+    </article>
+    <article>
+      <h2>Frontier model releases stay quiet</h2>
+      <p>No new flagship model from OpenAI, Google or Anthropic landed over the weekend; Anthropic&rsquo;s next frontier model remains paused (pretraining pushed to January under Amodei&rsquo;s self-imposed pacing). The week&rsquo;s real AI action was in funding (Cognition) and Chinese open-weight models (MiniMax, plus Amazon&rsquo;s Ergo).</p>
+      <p class="src"><a href="https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology">Al Jazeera</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">Automotive &amp; MBD</div>
     <article>
-      <h2>Embotech crosses one million autonomous vehicle movements in BMW plants</h2>
-      <p>Driverless-logistics firm Embotech said on 6&nbsp;December its software has now completed more than a million automated vehicle movements across BMW factories &mdash; roughly 3,500 a day at Dingolfing, Leipzig, Regensburg and Oxford &mdash; moving finished cars without drivers. A concrete datapoint on how far motion-planning has scaled inside real production environments.</p>
-      <p class="src"><a href="https://roboticsandautomationnews.com/2026/12/06/embotech-reveals-lessons-learned-from-one-million-automated-vehicle-movements-at-bmw-factories/108124">Robotics &amp; Automation News</a></p>
+      <h2>Ford makes Latitude&nbsp;AI hands-free hardware standard on the &#36;28,350 Fathom</h2>
+      <p>On 3&nbsp;December Ford confirmed its 2027 Fathom midsize electric pickup (from &#36;28,350, before a &#36;1,595 destination fee) will ship with the hands-free highway sensor suite &mdash; six cameras and four radars &mdash; as standard. The system is built by Latitude&nbsp;AI, Ford&rsquo;s in-house driver-assist subsidiary; subscription pricing for activation is still TBD, and an eyes-off capability is targeted for 2028. Hands-free assist reaching a sub-&#36;30k vehicle is a concrete democratisation datapoint for anyone building ADAS. <span class="tag">(on sale early 2027; activation price not yet set)</span></p>
+      <p class="src"><a href="https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/">Electrek</a></p>
     </article>
     <article>
-      <h2>Tesla&rsquo;s hands-off FSD tipped for Europe-wide approval this month</h2>
-      <p>Reports say Europe-wide approval of Tesla Assisted Driving (TAD/FSD) could land at the EU type-approval TCMV committee&rsquo;s December meeting, which would clear supervised FSD across the bloc; a v15.0.2 software rollout reportedly began around 3&nbsp;December. <span class="tag">(single enthusiast-site report, unconfirmed &mdash; an expectation, not an approval)</span></p>
-      <p class="src"><a href="https://www.teslaoracle.com/2026/12/02/europe-wide-tesla-fsd-assisted-driving-tad-approval-expected-in-tcmvs-december-meeting/">Tesla Oracle</a></p>
+      <h2>Tesla begins Assisted Driving rollout in China</h2>
+      <p>On the evening of 4&nbsp;December Tesla started pushing its FSD-based &ldquo;Tesla Assisted Driving&rdquo; software over the air to owners in mainland China in batches, limited to AI4-hardware Model&nbsp;3/Y/S/X built from 2023 onward. It remains a Level&nbsp;2 supervised system (priced around &yen;64,000), and Tesla has not confirmed this batch rollout equals full regulatory clearance. A separate EU type-approval vote is reportedly set for 15&nbsp;December. <span class="tag">(scope of the rollout disputed; some owners report they cannot yet see it)</span></p>
+      <p class="src"><a href="https://technode.com/2026/12/04/tesla-begins-fsd-based-assisted-driving-rollout-in-china/">TechNode</a></p>
     </article>
     <article>
-      <h2>DeepRoute.ai: driverless cars at scale within three years</h2>
-      <p>At Fortune Brainstorm Tech, DeepRoute.ai&rsquo;s Liu&nbsp;Xuan said large-scale driverless operation is about three years out. The firm began robotaxi service in three Chinese cities including Shanghai in 2026 and plans a Shenzhen public launch &ldquo;very soon.&rdquo;</p>
-      <p class="src"><a href="https://fortune.com/2026/12/04/driverless-cars-at-scale-coming-within-three-years/">Fortune</a></p>
-    </article>
-    <article>
-      <h2>Rivian&rsquo;s second Autonomy &amp; AI&nbsp;Day lands 9 December</h2>
-      <p>Rivian livestreams at 10am&nbsp;PT on 9&nbsp;December, expected to update point-to-point assisted driving and the in-house AI chip and Gen&nbsp;3 compute platform (ACM3&nbsp;+&nbsp;LiDAR) due on R2 from end-2026 &mdash; a live example of an OEM owning its autonomy silicon and software stack. <span class="tag">(event confirmed; 2026 announcements not yet made)</span></p>
-      <p class="src"><a href="https://rivian.com/events/autonomy-and-ai-day">Rivian</a></p>
+      <h2>Waymo moves its self-driving compute to AMD</h2>
+      <p>Waymo signed a multiyear partnership (reported 2&nbsp;December) to use AMD embedded computing for its autonomous platform, running perception, planning and real-time vehicle control on Waymo&rsquo;s own software stack &mdash; a notable shift away from the Nvidia-default AV compute story. Context: last month California&rsquo;s DMV barred Waymo from the state&rsquo;s freeways, citing an &ldquo;imminent hazard.&rdquo;</p>
+      <p class="src"><a href="https://www.just-auto.com/newsletters/waymo-signs-multiyear-amd-deal">just-auto</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">India &middot; Cars &amp; Bikes</div>
     <article>
-      <h2>Honda enters India&rsquo;s EV market with the Alpha at &#8377;18.99 lakh</h2>
-      <p>Honda launched its first India EV, the Alpha SUV, on 2&nbsp;December at an introductory &#8377;18.99&nbsp;lakh (ex-showroom), rising to &#8377;20.99&nbsp;lakh across Core/Pro/Ultra trims &mdash; or from &#8377;10.89&nbsp;lakh under a Battery-as-a-Service plan. It carries a 51.3&nbsp;kWh pack, up to 502&nbsp;km claimed range, Level&nbsp;2 ADAS and a 10-year battery warranty; bookings are open, deliveries from January&nbsp;2027. India is both the launch market and the Alpha&rsquo;s global production base (Rajasthan). <span class="tag">(mid-trim prices vary slightly by source)</span></p>
-      <p class="src"><a href="https://www.autocarindia.com/car-news-amp/honda-alpha-launched-at-rs-19-lakh-441472">Autocar India</a></p>
+      <h2>Mahindra XEV&nbsp;9e Sporteq launches tomorrow (8&nbsp;December)</h2>
+      <p>Mahindra launches the XEV&nbsp;9e Sporteq on 8&nbsp;December &mdash; its second Sporteq-badged EV after the BE&nbsp;6 Sporteq (from &#8377;19.45&nbsp;lakh in August). Reports point to a larger 70&nbsp;kWh pack and software additions (Google&nbsp;Gemini, personalised profiles, in-car gaming); Mahindra says Sporteq features will reach existing BE&nbsp;6 / XEV&nbsp;9e / XEV&nbsp;9S owners via OTA from January&nbsp;2027. Price not yet announced. <span class="tag">(battery and feature list unconfirmed pre-launch)</span></p>
+      <p class="src"><a href="https://www.evfy.in/news/mahindra-xev-9e-sporteq-set-for-december-8-india-launch-heres-what-we-know-so-far">EVFY</a></p>
     </article>
     <article>
-      <h2>India&rsquo;s electric car sales nearly double in November; Kia overtakes VinFast</h2>
-      <p>Electric car registrations hit ~33,400 in November, up ~95% year-on-year, pushing 2026 EV car sales past 3&nbsp;lakh units. Tata led, with Mahindra and JSW&nbsp;MG next; Kia jumped ~298% to 2,116 units. Electric two-wheelers ran ~2.12&nbsp;lakh, up ~70% year-on-year. <span class="tag">(VAHAN-based industry data; totals vary by category counted)</span></p>
-      <p class="src"><a href="https://www.autocarpro.in/news/electric-car-sales-nearly-double-in-november-cross-3-lakh-units-in-2026-136269">Autocar Professional</a></p>
+      <h2>Mahindra raises SUV and EV prices up to 3.5% from 1 January 2027</h2>
+      <p>Announced 3&nbsp;December: Mahindra will lift prices across its range &mdash; including the born-electric BE&nbsp;6, XEV&nbsp;9e and XEV&nbsp;9S plus the XUV&nbsp;3XO&nbsp;EV, and its ICE SUVs &mdash; by up to 3.5% (weighted average ~1.5%), blaming higher commodity costs. It is the first revision to reach the BE&nbsp;6 and XEV&nbsp;9e; per-model amounts are not yet detailed. Worth noting if a purchase is on the near horizon.</p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/mahindra-cars-to-become-pricier-from-january-2027-441498">Autocar India</a></p>
     </article>
     <article>
-      <h2>E-scooter leaderboard reshuffles: Bajaj and Ather gain, Ola slips</h2>
-      <p>November e-2W numbers showed TVS (58,679) and Bajaj Chetak (52,342) leading with Ather gaining momentum, while Ola Electric fell 27.5% month-on-month to 8,771 units and was overtaken by Ampere. Several December scooter launches are tipped (TVS iQube&nbsp;ST, Ather EL01) but remain unconfirmed. <span class="tag">(November registration data; December launch dates are pre-launch estimates)</span></p>
-      <p class="src"><a href="https://evindia.online/news/ev-2-wheeler-sales-november-2026-india">EV India</a></p>
-    </article>
-    <article>
-      <h2>Volkswagen Virtus facelift launches 11 December</h2>
-      <p>VW&rsquo;s Virtus sedan gets its first comprehensive update since its 2022 India launch on 11&nbsp;December &mdash; one of the few confirmed price launches on this month&rsquo;s calendar, alongside the Mahindra XEV&nbsp;9e Sporteq on 8&nbsp;December. <span class="tag">(dates per launch calendars)</span></p>
-      <p class="src"><a href="https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438">Autocar India</a></p>
+      <h2>Italjet enters India with the Dragster scooter line</h2>
+      <p>Italian brand Italjet made its India debut at India Bike Week (4&ndash;5&nbsp;December), confirming the sporty Dragster&nbsp;300, 459 and 700 for the market, with deliveries expected from Q2&nbsp;2027. A rare new premium two-wheeler entrant in a market otherwise dominated by commuter and EV launches. <span class="tag">(India prices not yet announced)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/italjet-dragster-lineup-debut-at-eicma-2026-441215">Autocar India</a></p>
     </article>
   </section>
 
   <div class="archive">
     <strong>Past editions:</strong>
-    <span id="archive-list"><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+    <span id="archive-list"><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
   </div>
 
   <footer>Compiled by Claude &middot; updated daily</footer>
