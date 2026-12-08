@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Tuesday, 8 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">The autonomy stack is going driverless and in-house: Motional (Hyundai-majority-owned) has pulled the safety driver on its Uber robotaxis in Las Vegas, and Rivian hosts its Autonomy &amp; AI Day tomorrow to show off custom silicon and a next-gen self-driving platform &mdash; carmakers owning the compute and the AI driver, not renting them.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Anthropic and OpenAI both disclose flaws in the cryptography securing the internet</h2>
+      <p>Researchers at Anthropic and OpenAI say they independently found weaknesses in widely used public-key cryptography. In response Google announced that Chrome will stop trusting certificates issued by certificate authorities using ECDSA P-256 keys starting 15&nbsp;March&nbsp;2027. The companies have not said whether the two disclosures are connected, and no concrete break of deployed TLS has been demonstrated. <span class="tag">(labs&rsquo; own disclosures; practical impact still unclear)</span></p>
+      <p class="src"><a href="https://bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet">BleepingComputer</a></p>
+    </article>
+    <article>
+      <h2>Google pushes Gemini 4 into real-time voice with Gemini&nbsp;4 Live</h2>
+      <p>Google rolled out Gemini&nbsp;4 Live and Gemini&nbsp;4 Live Translate, aimed at faster, lower-latency real-time voice conversation and on-the-fly speech translation. It follows last month&rsquo;s Gemini&nbsp;4 Neon, a mid-priced coding-and-analysis model &mdash; Google leaning on the product layer rather than a new frontier flagship.</p>
+      <p class="src"><a href="https://aiweekly.co/ai-news-today">AI Weekly</a></p>
+    </article>
+    <article>
+      <h2>OpenAI widens its &ldquo;Dots&rdquo; feature to ChatGPT Plus worldwide</h2>
+      <p>OpenAI is bringing Dots to ChatGPT Plus users globally, and separately said its newest model clears its internal &ldquo;High&rdquo; bar for AI self-improvement capability &mdash; a notable framing given the labs&rsquo; current public talk of slowing down. Both claims are OpenAI&rsquo;s own. <span class="tag">(vendor claims; self-improvement grading is OpenAI&rsquo;s internal scale)</span></p>
+      <p class="src"><a href="https://aiweekly.co/ai-news-today">AI Weekly</a></p>
+    </article>
+    <article>
+      <h2>No new Western frontier flagship &mdash; the cadence is Chinese open weights</h2>
+      <p>No new top-tier model from OpenAI, Google or Anthropic landed in the last 48&nbsp;hours; Anthropic&rsquo;s next frontier pretraining is still pushed to January. The steady stream of releases is Chinese and open-weight &mdash; trackers list Alibaba&rsquo;s Qwen4-35B-A3B and Z.ai&rsquo;s GLM-5.4 in early December, on top of last week&rsquo;s MiniMax&nbsp;M4 and Amazon&rsquo;s Ergo. <span class="tag">(release list is aggregator-reported, not yet checked against each lab)</span></p>
+      <p class="src"><a href="https://pricepertoken.com/news/model-releases">PricePerToken</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>Motional goes fully driverless on Uber in Las Vegas</h2>
+      <p>On 2&nbsp;December Motional &mdash; now majority-owned by Hyundai &mdash; removed the safety operator from its Hyundai Ioniq&nbsp;5 robotaxis on Uber&rsquo;s network in Las Vegas, hitting its year-end driverless target with four weeks to spare after relaunching with safety drivers in March. Riders requesting UberX/Comfort can be matched with one at no extra cost and can decline. Vegas is now the first US city with two fully driverless partners on Uber (Zoox joined in November). <span class="tag">(opt-in via Uber Ride Preferences; fleet size not disclosed)</span></p>
+      <p class="src"><a href="https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/">Electrek</a></p>
+    </article>
+    <article>
+      <h2>Rivian&rsquo;s Autonomy &amp; AI Day is tomorrow (9&nbsp;December)</h2>
+      <p>Rivian hosts its second Autonomy &amp; AI Day on 9&nbsp;December, livestreamed at 10am&nbsp;PT. At last year&rsquo;s inaugural event it unveiled its in-house ACM3 autonomy computer and a &#36;2,500 (or &#36;49.99/mo) Autonomy+ upgrade, with Gen&nbsp;3 autonomy hardware and LiDAR slated to ship on R2 from late 2026 &mdash; a carmaker building its own silicon and self-driving stack rather than buying it. <span class="tag">(preview; tomorrow&rsquo;s announcements not yet known)</span></p>
+      <p class="src"><a href="https://rivian.com/en-US/events/autonomy-and-ai-day">Rivian</a></p>
+    </article>
+    <article>
+      <h2>Mercedes opens early access to its MB.Drive Assist Pro point-to-point system</h2>
+      <p>Mercedes-Benz is starting a US Early Access Program for MB.Drive Assist Pro, a point-to-point assisted-driving system, in select California cities this month, with a wider US rollout planned for 2027. It runs on a 27-sensor suite &mdash; 10&nbsp;cameras, 5&nbsp;radars and 12&nbsp;ultrasonic sensors &mdash; a useful reference point on the sensor count OEMs are now productionising for urban and highway corridors.</p>
+      <p class="src"><a href="https://www.autoconnectedcar.com/2026/11/autonomous-self-driving-vehicle-news-mercedes-benz-tier-iv-aeye-rivian-sonatus-forvia-hella/">AutoConnectedCar</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Mahindra XEV&nbsp;9e Sporteq launches today</h2>
+      <p>Mahindra launches the XEV&nbsp;9e Sporteq today (8&nbsp;December), its second Sporteq-badged EV after the BE&nbsp;6 Sporteq. Reports point to a new 70&nbsp;kWh pack and added software (personalised profiles, in-car gaming) at a slight premium over the standard XEV&nbsp;9e&rsquo;s &#8377;21.90&nbsp;lakh start (range to ~&#8377;31&nbsp;lakh, ex-showroom). The official launch-day price was not yet published at the time of writing. <span class="tag">(battery and price unconfirmed until Mahindra&rsquo;s release)</span></p>
+      <p class="src"><a href="https://www.cartoq.com/car-news/mahindra-xev-9e-sporteq-launch-70kwh-battery/">CarToq</a></p>
+    </article>
+    <article>
+      <h2>A busy December launch slate: JSW Combat, Honda Alpha, VW Virtus facelift</h2>
+      <p>Beyond Mahindra, December brings JSW&rsquo;s Combat PHEV SUV (unveiled early month, a rebadged Jetour&nbsp;T2 PHEV, est. &#8377;30&ndash;45&nbsp;lakh, deliveries from mid-January), Honda&rsquo;s Alpha EV SUV world premiere (held 2&nbsp;December; production name and price still TBC), and the Volkswagen Virtus facelift reportedly going on sale around 11&nbsp;December. <span class="tag">(prices largely pre-launch estimates)</span></p>
+      <p class="src"><a href="https://news24online.com/auto/new-car-launches-in-india-in-december-2026-honda-alpha-jsw-combat-volkswagen-virtus-facelift-and-more/957388/">News24</a></p>
+    </article>
+    <article>
+      <h2>Motovolt launches the URBN&nbsp;X low-speed e-scooter at &#8377;57,999</h2>
+      <p>Kolkata-based Motovolt launched the URBN&nbsp;X on 1&nbsp;December at an introductory &#8377;57,999 &mdash; a ~48&nbsp;kg, roughly 100&nbsp;km-range low-speed electric two-wheeler that needs no licence or registration, covered by a 5-year vehicle warranty. Aimed squarely at short-distance urban commuting. A reminder that most of India&rsquo;s two-wheeler EV volume is still at the affordable, sub-25&nbsp;km/h end.</p>
+      <p class="src"><a href="https://www.autocarpro.in/news/motovolt-mobility-launches-urbn-x-lightweight-electric-two-wheele-136288">Autocar Professional</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
