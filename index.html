@@ -78,73 +78,73 @@
     <h1>The Morning Brief</h1>
     <div class="dateline">
       <span>Bengaluru</span>
-      <span id="edition-date">Wednesday, 9 December 2026</span>
+      <span id="edition-date">Thursday, 10 December 2026</span>
       <span>For Odin</span>
     </div>
   </header>
 
-  <p class="lead">The carmaker-owns-the-stack story gets its headline act today: Rivian&rsquo;s second Autonomy &amp; AI Day (9&nbsp;December) is set to show the custom silicon and in-house compute meant to push hands-off, eyes-off driving down to the mass-market R2 &mdash; the clearest sign yet that OEMs intend to own the AI driver and the chips under it, not rent them.</p>
+  <p class="lead">Rivian turned its second Autonomy &amp; AI Day (9&nbsp;December) from promise into product: its in-house RAP1 chip is now in volume manufacturing, hands-off &ldquo;Point to Point&rdquo; driving is rolling out, and Anthropic&rsquo;s Claude is heading into the cabin &mdash; an OEM visibly owning the chip, the compute and the AI driver, not renting them.</p>
 
   <section>
     <div class="section-title">AI &amp; LLMs</div>
     <article>
-      <h2>Labs reportedly pause the AI crypto-flaw work at the NSA&rsquo;s request</h2>
-      <p>After last week&rsquo;s disclosure that Anthropic&rsquo;s and OpenAI&rsquo;s models independently surfaced mathematical weaknesses in P-256 public-key cryptography, Tuesday&rsquo;s AI digests report that Google, OpenAI and Anthropic have paused the research at the NSA&rsquo;s request. Google has already committed Chrome to stop trusting certificates from CAs using ECDSA&nbsp;P-256 keys from 15&nbsp;March&nbsp;2027. No concrete break of deployed TLS has been demonstrated. <span class="tag">(aggregator-reported; no primary lab statement seen; practical impact still unclear)</span></p>
-      <p class="src"><a href="https://aiweekly.co/alerts/openai-and-anthropic-ai-models-found-p-256-crypto-flaws">AI Weekly</a></p>
+      <h2>Google&rsquo;s enterprise &ldquo;Gemini agent&rdquo; now routes work to Anthropic&rsquo;s Claude</h2>
+      <p>Google&rsquo;s Gemini Enterprise agent picks the best model per task and already orchestrates across its own Gemini family and Anthropic&rsquo;s Claude, with OpenAI and open-weight models flagged to follow. It&rsquo;s an explicit &ldquo;agent-over-model&rdquo; bet: Google sells the orchestration layer and concedes no single model wins every job. <span class="tag">(capability per Google Cloud; multi-model routing live now, OpenAI listed as coming)</span></p>
+      <p class="src"><a href="https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026">Google Cloud</a></p>
     </article>
     <article>
-      <h2>Meta keeps hammering on price with its closed &ldquo;Muse&rdquo; models</h2>
-      <p>Meta has swung from open-weight Llama to a paid API built around its closed Muse line, priced to undercut rivals. Muse&nbsp;Spark&nbsp;1.1 lists at &#36;1.25&#47;&#36;4.25 per million input&#47;output tokens &mdash; roughly 75&ndash;83&#37; below Claude Opus&nbsp;4.8&rsquo;s &#36;5&#47;&#36;25 &mdash; and the smallest model, Muse&nbsp;Ember, is pitched as nearly matching Claude Haiku&nbsp;5.5 at about a third of the per-task cost. The pressure point is inference economics, not benchmark headlines. <span class="tag">(Muse Spark launched mid-2026; prices per vendor/trade coverage, not a primary pricing page)</span></p>
-      <p class="src"><a href="https://venturebeat.com/ai/metas-proprietary-muse-ember-nearly-matches-claude-haiku-5-5-at-1-3-the-estimated-per-task-cost">VentureBeat</a></p>
+      <h2>AWS will run Claude inside a company&rsquo;s own data centre</h2>
+      <p>At re:Invent (2&nbsp;December) AWS and Anthropic said enterprises can self-host Claude on-premises via AWS AI Factories and Bedrock, on Trainium chips and/or Nvidia GPUs, with new Nitro&nbsp;v7 hardware isolating workloads so neither AWS nor Anthropic can see prompts or outputs. The target is regulated, data-sensitive shops that couldn&rsquo;t send data to a public API. <span class="tag">(official, AWS re:Invent)</span></p>
+      <p class="src"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a></p>
     </article>
     <article>
-      <h2>Microsoft lines up with Anthropic on blocking &ldquo;dangerous&rdquo; models</h2>
-      <p>In Tuesday&rsquo;s coverage Microsoft called for lawmakers to let regulators block &ldquo;dangerous&rdquo; AI models, echoing Anthropic&rsquo;s stance &mdash; a notable break from the lighter-touch, ship-first line favoured elsewhere in the industry, and a sign the safety-regulation debate is hardening as capability claims escalate. <span class="tag">(reported via a market wrap; watch for the companies&rsquo; own statements)</span></p>
-      <p class="src"><a href="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html">Yahoo Finance</a></p>
+      <h2>Frontier-model race goes quiet: loud rumours, zero new releases</h2>
+      <p>No new flagship model shipped from OpenAI or Anthropic in the first week of December &mdash; one tracker logged &ldquo;2 joint notes, 0 new models&rdquo; for the week. Rumoured Claude Sonnet&nbsp;5.6 / Opus&nbsp;5.6 are reportedly held back pending safety-classifier work, with a public release possibly slipping into January. <span class="tag">(release timing is rumour / aggregator-sourced, not official)</span></p>
+      <p class="src"><a href="https://www.openlux.ai/ai-news/635">OpenLux</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">Automotive &amp; MBD</div>
     <article>
-      <h2>Rivian&rsquo;s second Autonomy &amp; AI Day is today</h2>
-      <p>Rivian holds its second Autonomy &amp; AI Day today (9&nbsp;December) in Palo Alto. It is expected to detail the custom silicon and Gen-3 compute &mdash; its in-house ACM3 computer plus LiDAR, now in validation &mdash; meant to bring hands-off, eyes-off driving down to the cheaper R2 from late 2026. The read-across for MBD engineers is an OEM owning the full autonomy stack, silicon included, rather than integrating a supplier&rsquo;s. <span class="tag">(preview; today&rsquo;s announcements not yet known at publish time)</span></p>
-      <p class="src"><a href="https://rivian.com/stories/rivian-autonomy-ai-day">Rivian</a></p>
+      <h2>Rivian&rsquo;s AI Day delivers: custom silicon in volume, Claude in the cabin, robotaxi by 2028</h2>
+      <p>At its second Autonomy &amp; AI Day (9&nbsp;December) Rivian said its in-house RAP1 chip has entered volume manufacturing and is going into test and employee vehicles ahead of wider customer rollout in 2027; it began rolling out hands-off &ldquo;Point to Point&rdquo; driving for Autonomy+ subscribers, and will fold Anthropic&rsquo;s Claude into the Rivian Assistant. It also showed a driverless ride-hailing vehicle aimed at an Uber deployment in 2028. The MBD read-across: an OEM owning the whole stack &mdash; chip, compute and the AI driver. <span class="tag">(official; deployment dates are targets)</span></p>
+      <p class="src"><a href="https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day">Rivian</a></p>
     </article>
     <article>
-      <h2>California clears robotaxi airport pickups</h2>
-      <p>The California PUC adopted Decision D.26-12-001 on 3&nbsp;December in a unanimous 5&ndash;0 vote, opening the door to driverless passenger pickups at the state&rsquo;s airports for approved AV programmes. Tesla still needs separate DMV and CPUC authorisations before its service qualifies &mdash; a reminder that deployment is gated as much by the regulatory validation path as by the software.</p>
-      <p class="src"><a href="https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/">Teslarati</a></p>
+      <h2>Waymo runs its biggest robotaxi expansion yet</h2>
+      <p>Waymo (9&nbsp;December) opened more than 230 additional square miles of service across metros in Texas and Florida ahead of holiday demand &mdash; this after a 2026 in which highway operation reportedly slowed its growth. Waymo remains the clear volume leader in US driverless ride-hailing. <span class="tag">(official expansion; &ldquo;slowed by highway challenges&rdquo; per coverage)</span></p>
+      <p class="src"><a href="https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion">CleanTechnica</a></p>
     </article>
     <article>
-      <h2>Tesla says robotaxi is &ldquo;coming soon&rdquo; to Las Vegas and Arizona</h2>
-      <p>At its 3&nbsp;December shareholder meeting Elon Musk said Robotaxi will expand beyond the eight Texas and Florida cities it runs in today, naming Las Vegas and Arizona next. For scale, Waymo now operates more than 4,000 robotaxis across 15 US cities at roughly half a million paid rides a week &mdash; the gap Tesla is trying to close. <span class="tag">(Tesla timing is a stated intention, not a dated launch)</span></p>
-      <p class="src"><a href="https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix">TIKR</a></p>
+      <h2>Waymo picks AMD over Mobileye for self-driving compute</h2>
+      <p>Reports (3&nbsp;December) say Waymo selected AMD for its autonomous-vehicle processors, adding competitive pressure on Mobileye &mdash; whose Surround ADAS pitch leans on cutting one OEM&rsquo;s cost to roughly &#36;400 from about &#36;1,200. The compute-supplier choice is becoming as strategic as the perception stack itself. <span class="tag">(reported; Mobileye cost figures are company guidance)</span></p>
+      <p class="src"><a href="https://www.basisreport.com/news/mbly-mobileye-faces-pressure-waymo-picks-amd">Basis Report</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">India &middot; Cars &amp; Bikes</div>
     <article>
-      <h2>Volkswagen Virtus facelift launches 11&nbsp;December</h2>
-      <p>VW India launches the Virtus facelift on 11&nbsp;December &mdash; the midsize sedan&rsquo;s first mid-life update since its 2022 debut &mdash; with new head- and tail-lights, a fresh grille and front bumper, and redesigned alloys; production has already started. Price is expected near the current &#8377;10.7&ndash;19.2&nbsp;lakh (ex-showroom) band. <span class="tag">(final price only at launch)</span></p>
+      <h2>Volkswagen Virtus facelift launches tomorrow (11&nbsp;December)</h2>
+      <p>VW India launches the Virtus facelift on 11&nbsp;December &mdash; the midsize sedan&rsquo;s first update since its 2022 debut &mdash; with new head- and tail-lights, a fresh grille and front bumper, and redesigned alloys; production has already started. Price is expected near the current &#8377;10.7&ndash;19.2&nbsp;lakh (ex-showroom) band, confirmed at launch. <span class="tag">(final price only at launch)</span></p>
       <p class="src"><a href="https://www.autocarindia.com/car-news/volkswagen-virtus-facelift-to-launch-on-december-11-441359">Autocar India</a></p>
     </article>
     <article>
-      <h2>Next-gen Toyota Fortuner revealed globally; India waits until 2027</h2>
-      <p>Toyota unveiled the all-new Fortuner globally on 1&nbsp;December. India isn&rsquo;t getting it this year &mdash; reports point to a launch in the first half of 2027, with estimates around &#8377;38&ndash;52&nbsp;lakh (ex-showroom) and a 2.8L turbo-diesel paired with 48V mild-hybrid tech. <span class="tag">(India timing and price unconfirmed; powertrain per reports)</span></p>
-      <p class="src"><a href="https://www.businesstoday.in/auto/photo/toyota-fortuner-cost-rs18-45-lakh-in-2009-as-the-next-generation-is-revealed-heres-what-it-costs-now-569890-2026-11-27">Business Today</a></p>
+      <h2>India EV car sales nearly doubled in November</h2>
+      <p>Electric passenger-vehicle retail registrations nearly doubled year-on-year to 33,420 units in November 2026 (VAHAN data), with Kia taking the fourth spot from VinFast. Maruti, by contrast, has stayed below 1,500 EV units for four straight months &mdash; the market leader still conspicuously absent from the top of the EV table. <span class="tag">(VAHAN registration data)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/november-2026-ev-retail-sales-kia-takes-fourth-spot-from-vinfast-441465">Autocar India</a></p>
     </article>
     <article>
-      <h2>Bajaj and TVS run the e-scooter market; Ola keeps sliding</h2>
-      <p>November 2026 electric two-wheeler tallies put TVS on top (~58,700) with the Bajaj Chetak close behind (~52,300) and Ather around 32,800, while Ola Electric has collapsed to roughly 8,800 &mdash; a stark picture of how decisively the legacy two-wheeler makers have taken India&rsquo;s EV-scooter volume back from the start-ups. <span class="tag">(figures from an EV sales tracker; full-month Vahan data firms up after month-end)</span></p>
-      <p class="src"><a href="https://evindia.online/news/ev-2-wheeler-sales-november-2026-india">EV India</a></p>
+      <h2>Electric two-wheelers set to top 2 million units in 2026 &mdash; a first</h2>
+      <p>India&rsquo;s e-2W market is on course to cross 2 million annual sales for the first time. November standings: TVS led (~58,700), Bajaj Chetak close behind (~52,300), Ather ~32,800, while Ola Electric collapsed to ~8,800 &mdash; the legacy makers now firmly holding volume the start-ups once owned. <span class="tag">(figures from EV sales trackers; full-month Vahan data firms up after month-end)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/electric-two-wheelers-set-to-cross-2-million-sales-in-2026-439910">Autocar India</a></p>
     </article>
   </section>
 
   <div class="archive">
     <strong>Past editions:</strong>
-    <span id="archive-list"><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+    <span id="archive-list"><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
   </div>
 
   <footer>Compiled by Claude &middot; updated daily</footer>

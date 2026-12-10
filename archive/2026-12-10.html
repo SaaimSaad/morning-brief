@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Thursday, 10 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">Rivian turned its second Autonomy &amp; AI Day (9&nbsp;December) from promise into product: its in-house RAP1 chip is now in volume manufacturing, hands-off &ldquo;Point to Point&rdquo; driving is rolling out, and Anthropic&rsquo;s Claude is heading into the cabin &mdash; an OEM visibly owning the chip, the compute and the AI driver, not renting them.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Google&rsquo;s enterprise &ldquo;Gemini agent&rdquo; now routes work to Anthropic&rsquo;s Claude</h2>
+      <p>Google&rsquo;s Gemini Enterprise agent picks the best model per task and already orchestrates across its own Gemini family and Anthropic&rsquo;s Claude, with OpenAI and open-weight models flagged to follow. It&rsquo;s an explicit &ldquo;agent-over-model&rdquo; bet: Google sells the orchestration layer and concedes no single model wins every job. <span class="tag">(capability per Google Cloud; multi-model routing live now, OpenAI listed as coming)</span></p>
+      <p class="src"><a href="https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026">Google Cloud</a></p>
+    </article>
+    <article>
+      <h2>AWS will run Claude inside a company&rsquo;s own data centre</h2>
+      <p>At re:Invent (2&nbsp;December) AWS and Anthropic said enterprises can self-host Claude on-premises via AWS AI Factories and Bedrock, on Trainium chips and/or Nvidia GPUs, with new Nitro&nbsp;v7 hardware isolating workloads so neither AWS nor Anthropic can see prompts or outputs. The target is regulated, data-sensitive shops that couldn&rsquo;t send data to a public API. <span class="tag">(official, AWS re:Invent)</span></p>
+      <p class="src"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a></p>
+    </article>
+    <article>
+      <h2>Frontier-model race goes quiet: loud rumours, zero new releases</h2>
+      <p>No new flagship model shipped from OpenAI or Anthropic in the first week of December &mdash; one tracker logged &ldquo;2 joint notes, 0 new models&rdquo; for the week. Rumoured Claude Sonnet&nbsp;5.6 / Opus&nbsp;5.6 are reportedly held back pending safety-classifier work, with a public release possibly slipping into January. <span class="tag">(release timing is rumour / aggregator-sourced, not official)</span></p>
+      <p class="src"><a href="https://www.openlux.ai/ai-news/635">OpenLux</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>Rivian&rsquo;s AI Day delivers: custom silicon in volume, Claude in the cabin, robotaxi by 2028</h2>
+      <p>At its second Autonomy &amp; AI Day (9&nbsp;December) Rivian said its in-house RAP1 chip has entered volume manufacturing and is going into test and employee vehicles ahead of wider customer rollout in 2027; it began rolling out hands-off &ldquo;Point to Point&rdquo; driving for Autonomy+ subscribers, and will fold Anthropic&rsquo;s Claude into the Rivian Assistant. It also showed a driverless ride-hailing vehicle aimed at an Uber deployment in 2028. The MBD read-across: an OEM owning the whole stack &mdash; chip, compute and the AI driver. <span class="tag">(official; deployment dates are targets)</span></p>
+      <p class="src"><a href="https://rivian.com/newsroom/article/2026-rivian-autonomy-and-ai-day">Rivian</a></p>
+    </article>
+    <article>
+      <h2>Waymo runs its biggest robotaxi expansion yet</h2>
+      <p>Waymo (9&nbsp;December) opened more than 230 additional square miles of service across metros in Texas and Florida ahead of holiday demand &mdash; this after a 2026 in which highway operation reportedly slowed its growth. Waymo remains the clear volume leader in US driverless ride-hailing. <span class="tag">(official expansion; &ldquo;slowed by highway challenges&rdquo; per coverage)</span></p>
+      <p class="src"><a href="https://cleantechnica.com/2026/12/09/waymo-announces-huge-robotaxi-expansion">CleanTechnica</a></p>
+    </article>
+    <article>
+      <h2>Waymo picks AMD over Mobileye for self-driving compute</h2>
+      <p>Reports (3&nbsp;December) say Waymo selected AMD for its autonomous-vehicle processors, adding competitive pressure on Mobileye &mdash; whose Surround ADAS pitch leans on cutting one OEM&rsquo;s cost to roughly &#36;400 from about &#36;1,200. The compute-supplier choice is becoming as strategic as the perception stack itself. <span class="tag">(reported; Mobileye cost figures are company guidance)</span></p>
+      <p class="src"><a href="https://www.basisreport.com/news/mbly-mobileye-faces-pressure-waymo-picks-amd">Basis Report</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Volkswagen Virtus facelift launches tomorrow (11&nbsp;December)</h2>
+      <p>VW India launches the Virtus facelift on 11&nbsp;December &mdash; the midsize sedan&rsquo;s first update since its 2022 debut &mdash; with new head- and tail-lights, a fresh grille and front bumper, and redesigned alloys; production has already started. Price is expected near the current &#8377;10.7&ndash;19.2&nbsp;lakh (ex-showroom) band, confirmed at launch. <span class="tag">(final price only at launch)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/volkswagen-virtus-facelift-to-launch-on-december-11-441359">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>India EV car sales nearly doubled in November</h2>
+      <p>Electric passenger-vehicle retail registrations nearly doubled year-on-year to 33,420 units in November 2026 (VAHAN data), with Kia taking the fourth spot from VinFast. Maruti, by contrast, has stayed below 1,500 EV units for four straight months &mdash; the market leader still conspicuously absent from the top of the EV table. <span class="tag">(VAHAN registration data)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/november-2026-ev-retail-sales-kia-takes-fourth-spot-from-vinfast-441465">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Electric two-wheelers set to top 2 million units in 2026 &mdash; a first</h2>
+      <p>India&rsquo;s e-2W market is on course to cross 2 million annual sales for the first time. November standings: TVS led (~58,700), Bajaj Chetak close behind (~52,300), Ather ~32,800, while Ola Electric collapsed to ~8,800 &mdash; the legacy makers now firmly holding volume the start-ups once owned. <span class="tag">(figures from EV sales trackers; full-month Vahan data firms up after month-end)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/electric-two-wheelers-set-to-cross-2-million-sales-in-2026-439910">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
