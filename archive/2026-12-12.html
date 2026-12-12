@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Saturday, 12 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">Anthropic told the public its own systems&rsquo; catastrophic-risk level has risen since its last assessment &mdash; lifting the danger rating on AI that automates AI research and pushing the pre-training of its next frontier model into January &mdash; a rare case of a frontier lab openly tapping the brakes.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Anthropic says its AI&rsquo;s catastrophic-risk level has risen &mdash; and delays its next frontier model</h2>
+      <p>In an updated risk report (reported 11&nbsp;December), Anthropic said the catastrophic risks posed by its systems have grown since its previous assessment, citing an unreleased internal model. It reportedly raised the risk rating for AI automating AI R&amp;D from &ldquo;low&rdquo; to &ldquo;uncertain&rdquo; and pushed the pre-training of its next frontier model to January &mdash; in effect, a lab publicly slowing its own capability curve. <span class="tag">(core claim via Al&nbsp;Jazeera; the internal-model name and exact rating wording are as relayed in coverage, not confirmed from the primary report)</span></p>
+      <p class="src"><a href="https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment">Al Jazeera</a></p>
+    </article>
+    <article>
+      <h2>Google&rsquo;s enterprise &ldquo;Gemini agent&rdquo; goes global &mdash; running Gemini, Claude and (soon) OpenAI</h2>
+      <p>Google rolled its business Gemini Agent out worldwide (10&nbsp;December), now inside Google Workspace with a new AI Inbox in Gmail; admins can route tasks to Gemini&nbsp;4 or to Anthropic&rsquo;s Claude Opus&nbsp;5.5 and Sonnet&nbsp;5.5, with OpenAI models due on a trial basis from 14&nbsp;December. Google also shipped Gemini Transcribe&nbsp;1 and Transcribe Live&nbsp;1 for long-form and real-time audio. <span class="tag">(official rollout; OpenAI trial date is forward-looking)</span></p>
+      <p class="src"><a href="https://www.unite.ai/google-expands-gemini-agent-globally-ahead-of-openai-model-preview/">Unite.AI</a></p>
+    </article>
+    <article>
+      <h2>No Claude&nbsp;5.6 or confirmed new OpenAI flagship &mdash; frontier releases are in a lull</h2>
+      <p>As of early-December checks, Claude Opus&nbsp;5.6 and Sonnet&nbsp;5.6 remain tester rumours, absent from Anthropic&rsquo;s model, pricing and release-notes pages &mdash; consistent with the reported decision to delay its next pre-training run to January. A report that OpenAI unveiled a &ldquo;GPT-6.3 Astra&rdquo; update (MarketScreener, 11&nbsp;December) could not be verified against OpenAI&rsquo;s own pages. <span class="tag">(version names and timing are rumour or unverified)</span></p>
+      <p class="src"><a href="https://testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6">TestingCatalog</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>Rivian launches hands-free &ldquo;Point-to-Point,&rdquo; shows D2 robotaxi, unlocks ~$250M from Uber</h2>
+      <p>At its second Autonomy &amp; AI Day (9&nbsp;December), Rivian began a limited rollout of supervised hands-free Point-to-Point driving for Autonomy+ subscribers on R1/R2 model-year-2025-or-later vehicles, with a wide rollout targeted for mid-2027. Hitting an autonomy milestone unlocked a reported $250&nbsp;million tranche of Uber&rsquo;s up-to-$1.25&nbsp;billion milestone-based investment; Rivian also showed a pre-production D2 driverless rideshare vehicle built with Uber. <span class="tag">($250M figure per TechCrunch; amount not stated by Rivian)</span></p>
+      <p class="src"><a href="https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/">TechCrunch</a></p>
+    </article>
+    <article>
+      <h2>Rivian unveils in-house &ldquo;STAR card&rdquo; silicon &mdash; and is bringing Claude into its cars</h2>
+      <p>Rivian detailed a STAR card (Simulated Testing with Augmented Replay) that runs driving simulations off-vehicle on its own RAP1 chip, and said it will integrate Anthropic&rsquo;s Claude as an in-car assistant &mdash; a concrete example of a frontier LLM and custom autonomy silicon moving directly into the vehicle&rsquo;s software stack. <span class="tag">(official)</span></p>
+      <p class="src"><a href="https://thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day">The Next Web</a></p>
+    </article>
+    <article>
+      <h2>Mercedes-Benz begins US rollout of hands-off point-to-point ADAS</h2>
+      <p>Mercedes-Benz is deploying MB.Drive Assist Pro, its point-to-point driver-assistance system, in the US through an Early Access Program in select California cities beginning December&nbsp;2026 &mdash; another OEM pushing assisted driving toward a continuous door-to-door experience across highway and city. <span class="tag">(official; limited early-access rollout)</span></p>
+      <p class="src"><a href="https://www.autoconnectedcar.com/2026/11/autonomous-self-driving-vehicle-news-mercedes-benz-tier-iv-aeye-rivian-sonatus-forvia-hella/">AutoConnectedCar</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>India EV car sales cross 3 lakh for the year; Tata and Mahindra take ~64% of November</h2>
+      <p>Cumulative electric passenger-vehicle registrations reached about 3.23&nbsp;lakh units in January&ndash;November&nbsp;2026, up roughly 87% year-on-year (VAHAN data, ten major OEMs). November nearly doubled year-on-year to ~33,420&nbsp;units; Tata led with about 41% share, Mahindra second and JSW&nbsp;MG third, while Kia overtook VinFast for fourth. <span class="tag">(VAHAN registration data; the monthly figure ranges ~33.4k&ndash;34.4k across sources)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/november-2026-ev-retail-sales-kia-takes-fourth-spot-from-vinfast-441465">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>VW Virtus facelift: bookings open, deliveries from January &mdash; price still awaited</h2>
+      <p>Volkswagen revealed the Virtus facelift in full and opened bookings at a &#8377;11,000 token, with deliveries from January&nbsp;2027 and a new 8-speed torque-converter automatic joining the 1.0 and 1.5 TSI petrols. Final launch pricing was not officially confirmed in available reports; the outgoing car spans &#8377;10.71&ndash;19.20&nbsp;lakh (ex-showroom). <span class="tag">(price not officially confirmed at time of writing)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/volkswagen-virtus-facelift-revealed-in-full-bookings-commence-441555">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Two-wheelers quiet into year-end</h2>
+      <p>December is a seasonally slow month for new two-wheelers, with sales typically dipping, and no major bike or scooter launch was confirmed this week. Expected late-2026 models &mdash; Royal Enfield&rsquo;s Himalayan Electric and the TVS Jupiter Electric among them &mdash; remain unconfirmed. <span class="tag">(expected launches unconfirmed / rumoured)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/bike-scooter-sales-slow-down-in-december-438739">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
