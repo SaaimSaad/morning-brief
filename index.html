@@ -78,78 +78,83 @@
     <h1>The Morning Brief</h1>
     <div class="dateline">
       <span>Bengaluru</span>
-      <span id="edition-date">Sunday, 13 December 2026</span>
+      <span id="edition-date">Monday, 14 December 2026</span>
       <span>For Odin</span>
     </div>
   </header>
 
-  <p class="lead">Fierce rivals Anthropic and OpenAI jointly disclosed that their unreleased models had found a mathematical weakness in a variant of the elliptic-curve cryptography that secures much of the internet &mdash; and Anthropic has now barred Claude from being used to break encryption at all.</p>
+  <p class="lead">OpenAI shipped GPT&#8209;6.3 Astra, a new flagship with native audio-and-video understanding and a 24&#8209;hour &ldquo;persistent mode&rdquo; &mdash; and the first OpenAI model it rates &ldquo;Critical&rdquo; for cybersecurity, which triggered tighter default limits on high-risk security requests.</p>
 
   <section>
     <div class="section-title">AI &amp; LLMs</div>
     <article>
-      <h2>Anthropic and OpenAI jointly flag a cryptography weakness &mdash; and Anthropic bans Claude from breaking encryption</h2>
-      <p>After a rare 5&nbsp;December joint statement in which the two rivals said their unreleased models had found weaknesses in widely used internet cryptography, Anthropic updated its usage policy on 8&nbsp;December to bar Claude from being used to develop new attacks on encryption. Reporting (NYT) describes the find as a mathematical attack on a weaker variant of elliptic-curve cryptography, first spotted by Anthropic in October and reproduced by OpenAI in November; the safeguards are now live on Opus&nbsp;5.5, Fable&nbsp;5.2 and Mythos&nbsp;5.2. <span class="tag">(policy change official; the specific math and discovery timeline are per press reporting citing sources)</span></p>
-      <p class="src"><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a></p>
+      <h2>OpenAI ships GPT&#8209;6.3 Astra &mdash; native audio/video and a 24&#8209;hour &ldquo;persistent mode&rdquo;</h2>
+      <p>On 11&nbsp;December OpenAI released GPT&#8209;6.3&nbsp;Astra, its new flagship, roughly three weeks after the mixed-reception GPT&#8209;6.2. It adds native audio and video understanding and a &ldquo;persistent mode&rdquo; that can run a single request for up to 24&nbsp;hours; it is live in ChatGPT and Codex (Plus/Pro/Business/Edu/Enterprise) and in the API as <code>gpt-6.3-astra</code>, priced $8/$40 per million tokens below 272K context (same as 6.2). OpenAI also calls it its first model rated &ldquo;Critical&rdquo; for cybersecurity and tightened default restrictions on higher-risk security requests. <span class="tag">(release official; benchmark and safety-rating claims are OpenAI&rsquo;s own)</span></p>
+      <p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></p>
     </article>
     <article>
-      <h2>Brown University demonstrates ultra-thin &ldquo;multiferroic&rdquo; films aimed at low-power AI chips</h2>
-      <p>Brown engineers reported (10&nbsp;December, published in Nature&nbsp;Materials) a way to make multiferroic materials just a few atoms thick while keeping their electrical and magnetic properties &mdash; a possible route to far more energy-efficient logic and memory for AI hardware, where power draw is now the binding constraint. <span class="tag">(peer-reviewed research; commercial chips remain years off)</span></p>
-      <p class="src"><a href="https://www.technology.org/2026/12/10/breakthrough-from-brown-university-engineers-could-enable-energy-efficient-microchips-for-ai/">Technology.org</a></p>
+      <h2>Google opens its Gemini enterprise agent to rival Claude and OpenAI models</h2>
+      <p>Google said (11&nbsp;December) it is taking its Gemini agent into the workplace, and that the Gemini Enterprise / Agent platform on Google Cloud now offers Anthropic&rsquo;s Claude (Opus and Sonnet) alongside Gemini, with OpenAI models slated for preview &mdash; a notable move to let enterprises mix frontier models from direct competitors inside one agent stack. <span class="tag">(official)</span></p>
+      <p class="src"><a href="https://www.thestar.com.my/tech/tech-news/2026/12/11/google-takes-its-gemini-ai-agent-to-the-office">The Star</a></p>
     </article>
     <article>
-      <h2>Fei-Fei Li joins AMD to work on model&ndash;hardware co-design</h2>
-      <p>Fortune reported (8&nbsp;December) that Fei-Fei Li &mdash; the Stanford researcher often called a &ldquo;godmother of AI&rdquo; &mdash; is a few weeks into a role at AMD focused on co-designing AI models with the silicon that runs them, a sign of how much the frontier race has become a hardware race. Frontier model releases themselves stayed quiet this week. <span class="tag">(hire reported by Fortune)</span></p>
-      <p class="src"><a href="https://fortune.com/2026/12/08/fei-fei-li-amd-godmother-of-ai-nairr-recursive-self-improvement-nvidia-brainstorm-ai/">Fortune</a></p>
+      <h2>Anthropic stays quiet on models; adds async agent tooling</h2>
+      <p>No new Claude frontier model landed this week. Per developer trackers, Anthropic added &ldquo;async tools&rdquo; to the Messages API and Managed Agents (~9&nbsp;December) so agents keep working while slow tool calls run, and its next frontier model&rsquo;s pretraining has reportedly slipped to a January&nbsp;2027 start. <span class="tag">(async tooling and the pretraining-delay report are from secondary/tracker sources, not confirmed on Anthropic&rsquo;s own posts)</span></p>
+      <p class="src"><a href="https://claude.com/blog/category/announcements">Anthropic (announcements)</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">Automotive &amp; MBD</div>
     <article>
-      <h2>AUTOSAR spins up an AI concept group &mdash; dragging functional safety and SOTIF into machine learning</h2>
-      <p>A trade report says AUTOSAR has launched a concept group (led by Virtual Vehicle) to work out how AI and machine learning should be standardised across AUTOSAR Classic, Adaptive and Foundation &mdash; explicitly including the functional-safety and SOTIF (ISO&nbsp;21448) questions that probabilistic AI raises. For an MBD engineer, it is the clearest signal yet that AI-in-the-loop is being pulled into the formal automotive software standards. <span class="tag">(as reported by Automotive Testing Technology International; not independently confirmed against AUTOSAR&rsquo;s own release)</span></p>
-      <p class="src"><a href="https://www.automotivetestingtechnologyinternational.com/news/appointments-partnerships-investments-acquisitions/ai4ar-concept-group-launched-to-develop-autosar-ai-standardization-concepts.html">Automotive Testing Technology Intl</a></p>
+      <h2>Rivian starts rolling out &ldquo;Point to Point&rdquo; hands-free driving &mdash; reviewers say it&rsquo;s near Tesla FSD</h2>
+      <p>Off the back of its Autonomy &amp; AI Day, Rivian began (week of 8&nbsp;December) pushing its Level&nbsp;2 Point to Point system to a small Early Access group on Autonomy+ ($2,500 one-time or $49.99/month, undercutting Tesla FSD&rsquo;s $99/month). Early hands-on reviews rate it close to Tesla FSD in capability, though it still can&rsquo;t start from a parking space or reverse; broad rollout to Gen&#8209;2 R1 and R2 is targeted for mid&#8209;2027. Rivian&rsquo;s stack notably leans on Anthropic&rsquo;s Claude. <span class="tag">(rollout official; &ldquo;close to FSD&rdquo; is reviewer opinion, not a controlled test)</span></p>
+      <p class="src"><a href="https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/">Electrek</a></p>
     </article>
     <article>
-      <h2>Elektrobit and ETAS debut an integrated ADAS software foundation</h2>
-      <p>At the Automotive Engineering Exposition 2026 (early December), Elektrobit and ETAS unveiled a jointly integrated ADAS software foundation meant to cut the integration effort OEMs and Tier&nbsp;1s face when assembling driver-assistance stacks; Elektrobit separately said it will show software-defined-mobility work at CES&nbsp;2027. <span class="tag">(official)</span></p>
-      <p class="src"><a href="https://www.elektrobit.com/newsroom/">Elektrobit</a></p>
+      <h2>Survey: AI is writing safety-critical car software faster than the industry can prove it safe</h2>
+      <p>An HFS Research survey of 101 OEM and Tier&#8209;1 decision-makers (published this week) finds steering and ADAS &mdash; the highest functional-safety-stakes domains &mdash; are where AI-generated code is landing fastest, while the industry still lacks solid methods to demonstrate that AI-written safety software meets the bar. Directly relevant to anyone doing ISO&nbsp;26262 verification. <span class="tag">(industry survey)</span></p>
+      <p class="src"><a href="https://www.hfsresearch.com/research/ai-is-writing-the-software-that-steers-your-car/">HFS Research</a></p>
     </article>
     <article>
-      <h2>Waymo adds ~230 sq miles across five US metros</h2>
-      <p>On 8&nbsp;December Waymo expanded its service areas by more than 230&nbsp;square miles across Dallas, Houston, Miami, Orlando and Tampa &mdash; several of them cities where Tesla also runs robotaxi rides &mdash; while its freeway service reportedly stays paused pending two safety recalls. <span class="tag">(expansion and recall status reported via EV/trade outlets)</span></p>
-      <p class="src"><a href="https://teslanewswire.com/articles/waymo-holiday-expansion-230-square-miles-texas-florida-tesla-robotaxi-cities-dec-2026">Tesla News Wire</a></p>
+      <h2>Edge AI moves onto the MCU for real-time safety</h2>
+      <p>A Mobility Engineering Technology feature (this week) details running neural inference locally on automotive microcontrollers &mdash; for example, detecting dangerous 48V DC arcs &mdash; so the safety reaction happens deterministically in real time rather than off-board. A concrete example of ML being pushed into the embedded/MBD safety loop. <span class="tag">(technical feature)</span></p>
+      <p class="src"><a href="https://www.mobilityengineeringtech.com/component/content/article/56359-transforming-sdvs-with-neural-style-embedded-design">Mobility Engineering Technology</a></p>
     </article>
     <article>
-      <h2>California clears the path for driverless airport pickups</h2>
-      <p>A California Public Utilities Commission vote on 3&nbsp;December opened the way for Tesla, Waymo and Zoox to run fully driverless pickups at airports, subject to each airport&rsquo;s consent &mdash; a regulatory step that matters as robotaxi operators chase high-value, high-density trips. <span class="tag">(reported via trade outlets)</span></p>
-      <p class="src"><a href="https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/">Teslarati</a></p>
+      <h2>L&amp;T Technology Services launches SDVault.ai for the SDV V&#8209;cycle</h2>
+      <p>LTTS introduced SDVault.ai, packaging 250+ AI agents across functional safety, cybersecurity and verification for the software-defined-vehicle V&#8209;cycle; its CEO stressed that AI alone is insufficient for safety-critical work and must sit inside a disciplined process. <span class="tag">(official; announced 23&nbsp;November, gaining coverage now)</span></p>
+      <p class="src"><a href="https://www.cioandleader.com/lt-technology-services-launches-sdvault-ai-to-bring-engineering-intelligence-to-the-software-defined-vehicle-v-cycle/">CIO&amp;Leader</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">India &middot; Cars &amp; Bikes</div>
     <article>
-      <h2>India EV retail crosses 10% share for the first time in a calendar year</h2>
-      <p>FADA data (November figures, released this month) put EVs at 10.4% of retail for January&ndash;November&nbsp;2026, up from 7.9% a year earlier; November set a monthly record of about 3,44,710&nbsp;EVs, up ~51% year-on-year. Within November, EVs were 7.3% of passenger-vehicle retail and 6.6% of two-wheelers, while three-wheelers were roughly 64% electric. <span class="tag">(VAHAN-based FADA data; exact figures vary slightly by source)</span></p>
-      <p class="src"><a href="https://www.autocarpro.in/news/india-ev-retail-crosses-10-percent-share-in-january-november-2026-136441">Autocar Professional</a></p>
+      <h2>VW Virtus facelift launched &mdash; Volkswagen India&rsquo;s first Level&nbsp;2 ADAS</h2>
+      <p>On 11&nbsp;December Volkswagen revealed the Virtus facelift and opened bookings (token ~&#8377;11,000; deliveries from January&nbsp;2027). It brings a 360-degree camera and an eight-speed automatic, and is described as VW&rsquo;s first India model with Level&nbsp;2 ADAS since the Kushaq/Taigun. Final ex-showroom pricing was not confirmed in reports (estimates ~&#8377;10.8&ndash;19.7&nbsp;lakh). <span class="tag">(reveal/bookings official; final price per estimates)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/volkswagen-virtus-facelift-revealed-in-full-bookings-commence-441555">Autocar India</a></p>
     </article>
     <article>
-      <h2>Mahindra launches XEV&nbsp;9e Stiluxe at &#8377;22.75 lakh</h2>
-      <p>Mahindra launched the XEV&nbsp;9e Stiluxe, a better-equipped version of its flagship electric SUV, at &#8377;22.75&nbsp;lakh (ex-showroom) for the 70&nbsp;kWh &ldquo;One&rdquo; trim, with the 59&nbsp;kWh entry version dropped. A separate performance-flavoured &ldquo;Sporteq&rdquo; variant was reported for an 8&nbsp;December launch, though its price and 70&nbsp;kWh pack were not officially confirmed. <span class="tag">(Stiluxe price official; Sporteq details reported/unconfirmed)</span></p>
-      <p class="src"><a href="https://www.autocarindia.com/car-news/mahindra-xev-9e-stiluxe-launched-at-rs-2275-lakh-441526">Autocar India</a></p>
+      <h2>Ampere readies a new electric scooter, codenamed &ldquo;Icebreaker&rdquo;</h2>
+      <p>Greaves-owned Ampere said it will launch a new electric two-wheeler within about three months, internally codenamed Icebreaker &mdash; a sign the mass-market e-scooter fight (Ather, Ola, TVS, Bajaj) keeps intensifying. <span class="tag">(reported; specs and price not yet disclosed)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/ampere-to-launch-a-new-e-2w-in-three-months-codenamed-icebreaker-441439">Autocar India</a></p>
     </article>
     <article>
-      <h2>Italjet brings its Dragster scooters to India at India Bike Week</h2>
-      <p>Italian marque Italjet made its India debut around India&nbsp;Bike&nbsp;Week (early December), introducing its distinctive Dragster range &mdash; the Dragster&nbsp;300 and 459, with a 700 also in the lineup &mdash; premium performance scooters pitched at enthusiasts. Final India pricing and on-sale timing were still being detailed. <span class="tag">(debut confirmed; India pricing/availability per early reports)</span></p>
-      <p class="src"><a href="https://www.bikedekho.com/news/category-general-news/two-wheelers-to-be-launched-in-december-2026-italjet-dragster-range-20759">BikeDekho</a></p>
+      <h2>Norton Atlas spotted in production-spec ahead of India launch</h2>
+      <p>A near-production Norton Atlas was spotted testing (reported 11&nbsp;December), signalling the TVS-owned British marque is closing in on an India launch. No official date, price or specs yet. <span class="tag">(spy shots &mdash; not officially confirmed)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Ultraviolette lines up Tesseract scooter and Shockwave motorcycle for Q1&nbsp;2027</h2>
+      <p>Bengaluru&rsquo;s Ultraviolette said it will introduce its Tesseract electric maxi-scooter and Shockwave electric motorcycle in Q1&nbsp;2027, part of a plan for four new products &mdash; pushing India&rsquo;s premium electric two-wheeler segment further upmarket. <span class="tag">(company guidance)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/ultraviolette-to-launch-four-new-products-by-end-of-next-year-441116">Autocar India</a></p>
     </article>
   </section>
 
   <div class="archive">
     <strong>Past editions:</strong>
-    <span id="archive-list"><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+    <span id="archive-list"><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
   </div>
 
   <footer>Compiled by Claude &middot; updated daily</footer>

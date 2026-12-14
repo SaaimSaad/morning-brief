@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Monday, 14 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">OpenAI shipped GPT&#8209;6.3 Astra, a new flagship with native audio-and-video understanding and a 24&#8209;hour &ldquo;persistent mode&rdquo; &mdash; and the first OpenAI model it rates &ldquo;Critical&rdquo; for cybersecurity, which triggered tighter default limits on high-risk security requests.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>OpenAI ships GPT&#8209;6.3 Astra &mdash; native audio/video and a 24&#8209;hour &ldquo;persistent mode&rdquo;</h2>
+      <p>On 11&nbsp;December OpenAI released GPT&#8209;6.3&nbsp;Astra, its new flagship, roughly three weeks after the mixed-reception GPT&#8209;6.2. It adds native audio and video understanding and a &ldquo;persistent mode&rdquo; that can run a single request for up to 24&nbsp;hours; it is live in ChatGPT and Codex (Plus/Pro/Business/Edu/Enterprise) and in the API as <code>gpt-6.3-astra</code>, priced $8/$40 per million tokens below 272K context (same as 6.2). OpenAI also calls it its first model rated &ldquo;Critical&rdquo; for cybersecurity and tightened default restrictions on higher-risk security requests. <span class="tag">(release official; benchmark and safety-rating claims are OpenAI&rsquo;s own)</span></p>
+      <p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></p>
+    </article>
+    <article>
+      <h2>Google opens its Gemini enterprise agent to rival Claude and OpenAI models</h2>
+      <p>Google said (11&nbsp;December) it is taking its Gemini agent into the workplace, and that the Gemini Enterprise / Agent platform on Google Cloud now offers Anthropic&rsquo;s Claude (Opus and Sonnet) alongside Gemini, with OpenAI models slated for preview &mdash; a notable move to let enterprises mix frontier models from direct competitors inside one agent stack. <span class="tag">(official)</span></p>
+      <p class="src"><a href="https://www.thestar.com.my/tech/tech-news/2026/12/11/google-takes-its-gemini-ai-agent-to-the-office">The Star</a></p>
+    </article>
+    <article>
+      <h2>Anthropic stays quiet on models; adds async agent tooling</h2>
+      <p>No new Claude frontier model landed this week. Per developer trackers, Anthropic added &ldquo;async tools&rdquo; to the Messages API and Managed Agents (~9&nbsp;December) so agents keep working while slow tool calls run, and its next frontier model&rsquo;s pretraining has reportedly slipped to a January&nbsp;2027 start. <span class="tag">(async tooling and the pretraining-delay report are from secondary/tracker sources, not confirmed on Anthropic&rsquo;s own posts)</span></p>
+      <p class="src"><a href="https://claude.com/blog/category/announcements">Anthropic (announcements)</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <article>
+      <h2>Rivian starts rolling out &ldquo;Point to Point&rdquo; hands-free driving &mdash; reviewers say it&rsquo;s near Tesla FSD</h2>
+      <p>Off the back of its Autonomy &amp; AI Day, Rivian began (week of 8&nbsp;December) pushing its Level&nbsp;2 Point to Point system to a small Early Access group on Autonomy+ ($2,500 one-time or $49.99/month, undercutting Tesla FSD&rsquo;s $99/month). Early hands-on reviews rate it close to Tesla FSD in capability, though it still can&rsquo;t start from a parking space or reverse; broad rollout to Gen&#8209;2 R1 and R2 is targeted for mid&#8209;2027. Rivian&rsquo;s stack notably leans on Anthropic&rsquo;s Claude. <span class="tag">(rollout official; &ldquo;close to FSD&rdquo; is reviewer opinion, not a controlled test)</span></p>
+      <p class="src"><a href="https://electrek.co/2026/12/09/rivians-point-to-point-autonomy-is-shockingly-close-to-tesla-fsd/">Electrek</a></p>
+    </article>
+    <article>
+      <h2>Survey: AI is writing safety-critical car software faster than the industry can prove it safe</h2>
+      <p>An HFS Research survey of 101 OEM and Tier&#8209;1 decision-makers (published this week) finds steering and ADAS &mdash; the highest functional-safety-stakes domains &mdash; are where AI-generated code is landing fastest, while the industry still lacks solid methods to demonstrate that AI-written safety software meets the bar. Directly relevant to anyone doing ISO&nbsp;26262 verification. <span class="tag">(industry survey)</span></p>
+      <p class="src"><a href="https://www.hfsresearch.com/research/ai-is-writing-the-software-that-steers-your-car/">HFS Research</a></p>
+    </article>
+    <article>
+      <h2>Edge AI moves onto the MCU for real-time safety</h2>
+      <p>A Mobility Engineering Technology feature (this week) details running neural inference locally on automotive microcontrollers &mdash; for example, detecting dangerous 48V DC arcs &mdash; so the safety reaction happens deterministically in real time rather than off-board. A concrete example of ML being pushed into the embedded/MBD safety loop. <span class="tag">(technical feature)</span></p>
+      <p class="src"><a href="https://www.mobilityengineeringtech.com/component/content/article/56359-transforming-sdvs-with-neural-style-embedded-design">Mobility Engineering Technology</a></p>
+    </article>
+    <article>
+      <h2>L&amp;T Technology Services launches SDVault.ai for the SDV V&#8209;cycle</h2>
+      <p>LTTS introduced SDVault.ai, packaging 250+ AI agents across functional safety, cybersecurity and verification for the software-defined-vehicle V&#8209;cycle; its CEO stressed that AI alone is insufficient for safety-critical work and must sit inside a disciplined process. <span class="tag">(official; announced 23&nbsp;November, gaining coverage now)</span></p>
+      <p class="src"><a href="https://www.cioandleader.com/lt-technology-services-launches-sdvault-ai-to-bring-engineering-intelligence-to-the-software-defined-vehicle-v-cycle/">CIO&amp;Leader</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>VW Virtus facelift launched &mdash; Volkswagen India&rsquo;s first Level&nbsp;2 ADAS</h2>
+      <p>On 11&nbsp;December Volkswagen revealed the Virtus facelift and opened bookings (token ~&#8377;11,000; deliveries from January&nbsp;2027). It brings a 360-degree camera and an eight-speed automatic, and is described as VW&rsquo;s first India model with Level&nbsp;2 ADAS since the Kushaq/Taigun. Final ex-showroom pricing was not confirmed in reports (estimates ~&#8377;10.8&ndash;19.7&nbsp;lakh). <span class="tag">(reveal/bookings official; final price per estimates)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/volkswagen-virtus-facelift-revealed-in-full-bookings-commence-441555">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Ampere readies a new electric scooter, codenamed &ldquo;Icebreaker&rdquo;</h2>
+      <p>Greaves-owned Ampere said it will launch a new electric two-wheeler within about three months, internally codenamed Icebreaker &mdash; a sign the mass-market e-scooter fight (Ather, Ola, TVS, Bajaj) keeps intensifying. <span class="tag">(reported; specs and price not yet disclosed)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/ampere-to-launch-a-new-e-2w-in-three-months-codenamed-icebreaker-441439">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Norton Atlas spotted in production-spec ahead of India launch</h2>
+      <p>A near-production Norton Atlas was spotted testing (reported 11&nbsp;December), signalling the TVS-owned British marque is closing in on an India launch. No official date, price or specs yet. <span class="tag">(spy shots &mdash; not officially confirmed)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Ultraviolette lines up Tesseract scooter and Shockwave motorcycle for Q1&nbsp;2027</h2>
+      <p>Bengaluru&rsquo;s Ultraviolette said it will introduce its Tesseract electric maxi-scooter and Shockwave electric motorcycle in Q1&nbsp;2027, part of a plan for four new products &mdash; pushing India&rsquo;s premium electric two-wheeler segment further upmarket. <span class="tag">(company guidance)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/ultraviolette-to-launch-four-new-products-by-end-of-next-year-441116">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
