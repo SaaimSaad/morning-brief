@@ -78,73 +78,74 @@
     <h1>The Morning Brief</h1>
     <div class="dateline">
       <span>Bengaluru</span>
-      <span id="edition-date">Saturday, 19 December 2026</span>
+      <span id="edition-date">Sunday, 20 December 2026</span>
       <span>For Odin</span>
     </div>
   </header>
 
-  <p class="lead">Waymo&rsquo;s latest safety release crosses 339&nbsp;million fully driverless miles &mdash; with 84% fewer injury-reported crashes than human drivers &mdash; a day after Tesla filed for its own California driverless-testing permit.</p>
+  <p class="lead">Anthropic says its next Claude Opus will, by default, refuse to help with LLM pretraining research &mdash; the first time a frontier lab has built a capability it ships into a deliberate refusal.</p>
 
   <section>
     <div class="section-title">AI &amp; LLMs</div>
     <article>
-      <h2>OpenAI&rsquo;s GPT-6.3 Astra adds a 24-hour &ldquo;persistent mode&rdquo; for long-running agents</h2>
-      <p>OpenAI released GPT-6.3 Astra, whose headline feature is a persistent mode in Codex and the Responses API that lets the model keep working on a single task for up to 24&nbsp;hours (renewable). OpenAI reports 76.5% on its internal KernelGen 1P eval in persistent mode versus 60.8% at max effort, and is rolling it out to Plus, Pro, Business, Edu and Enterprise &mdash; not Free or Go. <span class="tag">(released 11&nbsp;Dec; a notable step toward day-long autonomous agents)</span></p>
-      <p class="src"><a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5Mac</a></p>
-    </article>
-    <article>
-      <h2>Anthropic ships Claude Quick Write and live translation</h2>
-      <p>On 17&nbsp;December Anthropic launched Quick Write in beta on Claude desktop &mdash; a lightweight in-place writing/editing surface &mdash; plus live translation in the iPhone and Android apps, available to Free, Pro, Max and Ultra plans. <span class="tag">(official; still in beta)</span></p>
-      <p class="src"><a href="https://testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation/">TestingCatalog</a></p>
-    </article>
-    <article>
-      <h2>Anthropic and Arm extend the Model Hardware Standard</h2>
-      <p>Anthropic said on 16&nbsp;December it is working with Arm and HHMI Janelia to widen the range of physical devices AI agents can operate under its Model Hardware Standard &mdash; an effort to give agents safe, standardised control of real-world lab and embedded hardware. <span class="tag">(company post; early-stage standards work)</span></p>
+      <h2>Anthropic&rsquo;s next Opus will block help with AI pretraining by default</h2>
+      <p>In a 18&nbsp;December safeguards post, Responsible Scaling Officer Sam McCandlish said Anthropic&rsquo;s next Opus model will refuse requests for frontier LLM pretraining research by default; blocked prompts fall back to Claude Opus 5.5. Ordinary ML and coding work &mdash; fraud models, recommendations, financial modelling &mdash; is untouched. It is a deliberate choice to not sell a capability the model has. <span class="tag">(official; applies to a model not yet released)</span></p>
       <p class="src"><a href="https://www.anthropic.com/news">Anthropic Newsroom</a></p>
+    </article>
+    <article>
+      <h2>Anthropic opens &ldquo;Claude Conjectures&rdquo; with up to $100M in grants</h2>
+      <p>On 17&nbsp;December Anthropic said its scientists used Claude to mine public biology datasets and generated tens of thousands of candidate discoveries. It is publishing the most promising as an open catalog and offering up to $100&nbsp;million in grants to researchers who pursue them. <span class="tag">(official; a bet on AI-generated scientific hypotheses)</span></p>
+      <p class="src"><a href="https://www.anthropic.com/news">Anthropic Newsroom</a></p>
+    </article>
+    <article>
+      <h2>Meta and Google push cheaper, open models</h2>
+      <p>Roundups on 18&ndash;19&nbsp;December report Meta released Muse&nbsp;Glimmer&nbsp;1.5 &mdash; a 30B dense, open-weight multimodal model under Apache&nbsp;2.0 claimed to run strong agentic/coding workloads on a single consumer GPU &mdash; while Google shipped Gemini&nbsp;Helium, a coding-focused model said to cut costs 20&ndash;30% versus its predecessor. <span class="tag">(reported via AI-news aggregators; not yet confirmed on Meta/Google&rsquo;s own blogs &mdash; treat specs as unverified)</span></p>
+      <p class="src"><a href="https://aienews.org/digest/2026-12-19/">AI News digest, 19 Dec</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">Automotive &amp; MBD</div>
     <article>
-      <h2>Waymo passes 339M driverless miles with hard safety numbers</h2>
-      <p>Waymo&rsquo;s 16&nbsp;December Safety Impact update covers 339.1&nbsp;million fully autonomous miles through September 2026 across 11 US regions (adding Miami, Dallas, Orlando, Nashville, Houston and San Antonio). It reports 84% fewer injury-reported crashes than human drivers and four serious-injury-or-worse crashes versus ~76 expected. Dallas is the one region above the human benchmark (one crash in 3.6M miles), though not at statistical significance. <span class="tag">(official data; company self-reported methodology)</span></p>
-      <p class="src"><a href="https://waymo.com/blog/shorts/dec2026safetyhub/">Waymo</a></p>
+      <h2>AUTOSAR launches AI4AR group to standardise AI in the car</h2>
+      <p>AUTOSAR has stood up an AI4AR Concept Group to define how AI is integrated into automotive software. Scope includes protecting deployed models from tampering (model signing, secure loading), runtime plausibility checks, and the functional-safety and SOTIF implications of probabilistic AI for established development processes &mdash; directly in the ISO&nbsp;26262 / ISO&nbsp;21448 world. <span class="tag">(industry body; concept-group stage, launched mid-December)</span></p>
+      <p class="src"><a href="https://www.autonomousvehicleinternational.com/news/legislation/ai4ar-concept-group-launched-to-develop-autosar-ai-standardization-concepts.html">Autonomous Vehicle International</a></p>
     </article>
     <article>
-      <h2>Tesla files for a California driverless-testing permit</h2>
-      <p>The California DMV confirmed on 16&nbsp;December it is reviewing Tesla&rsquo;s application for a driverless testing permit &mdash; Tesla currently holds only the safety-driver-required permit. California&rsquo;s April rules require 50,000 miles of supervised testing in the target area first, and a separate deployment permit plus CPUC approval before any paid rides. <span class="tag">(confirmed by DMV; application details not public)</span></p>
-      <p class="src"><a href="https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/">Electrek</a></p>
+      <h2>Bosch and Microsoft extend cockpit-AI collaboration</h2>
+      <p>On 17&nbsp;December Bosch and Microsoft said they are expanding their tie-up on a hybrid cockpit AI &mdash; running on Bosch&rsquo;s Ally.Cockpit with Microsoft cloud &mdash; designed to be integrated into existing OEM vehicle software architectures rather than requiring a clean-sheet platform. <span class="tag">(company press release)</span></p>
+      <p class="src"><a href="https://www.globenewswire.com/news-release/2026/12/17/3423431/0/en/from-voice-to-motion-bosch-and-microsoft-expand-collaboration-to-bring-ai-deeper-into-the-vehicle.html">GlobeNewswire</a></p>
     </article>
     <article>
-      <h2>BMW&rsquo;s Highway Assistant goes live in France; urban system due 2027</h2>
-      <p>Reporting on 16&nbsp;December says BMW&rsquo;s hands-off Highway Assistant is now available in France, including on the new iX3 and i3, with a navigation-guided urban driver-assist system (lane changes, turns, roundabouts, right-of-way) planned for 2027. BMW has stepped back from paid Level&nbsp;3 on cost grounds. <span class="tag">(reported; rollout and feature scope vary by market)</span></p>
-      <p class="src"><a href="https://www.car-revs-daily.com/2026/12/16/our-investigation-autonomous-driving-moving-forward-or-backward/">Car Revs Daily</a></p>
+      <h2>Cerence unveils an in-vehicle AI Box built on NVIDIA</h2>
+      <p>Also on 17&nbsp;December, Cerence AI announced an edge &ldquo;AI Box&rdquo; on NVIDIA silicon for voice and vision in the cabin, pitched to plug into existing infotainment interfaces &mdash; part of the wider move to add on-device AI compute to cars already in production. <span class="tag">(company press release)</span></p>
+      <p class="src"><a href="https://www.globenewswire.com/news-release/2026/12/17/3423443/0/en/cerence-ai-advances-in-vehicle-voice-and-vision-experiences-with-an-ai-box-built-on-nvidia.html">GlobeNewswire</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <p class="tag" style="margin-bottom:16px;">Light launch news in the exact 24&ndash;48h window &mdash; the firmest items this weekend are an updated date and the latest market data.</p>
     <article>
-      <h2>Maruti joins the January price-hike wave &mdash; up to &#8377;30,000</h2>
-      <p>Maruti Suzuki said on 15&nbsp;December it will raise prices of select models by up to &#8377;30,000 (ex-showroom) from January 2027, citing input-cost pressure; models and exact amounts aren&rsquo;t yet named. Hyundai has announced a similar up-to-&#8377;30,000 hike, JSW MG up to 5% and Kia up to 2%, all from January. <span class="tag">(official filing; a near-industry-wide move)</span></p>
-      <p class="src"><a href="https://www.autocarindia.com/car-news/maruti-to-hike-prices-by-up-to-rs-30000-in-january-2027-441599">Autocar India</a></p>
+      <h2>Tata Safari EV now points to a January 2027 launch</h2>
+      <p>Despite earlier festive-season talk of a late-December launch, recent reporting (Newsbytes; a CarToQ launch invite) now puts Tata&rsquo;s first three-row EV in January&nbsp;2027, alongside the Mahindra BE&nbsp;07. Price estimates run roughly &#8377;22&ndash;32&nbsp;lakh. <span class="tag">(date still not officially confirmed by Tata; sources now favour Jan 2027 over Dec 2026)</span></p>
+      <p class="src"><a href="https://www.cartoq.com/car-news/tata-safari-ev-mahindra-be07-january-2027-launch/">CarToQ</a></p>
     </article>
     <article>
-      <h2>2027 Triumph Tiger 900 range lands with radar-based rider aids</h2>
-      <p>The updated Triumph Tiger 900 is listed in India from &#8377;14.75&nbsp;lakh (GT), &#8377;16.95&nbsp;lakh (GT Pro) and &#8377;17.95&nbsp;lakh (Rally Pro), ex-showroom &mdash; with a refined ~108bhp triple and radar-based rider assistance. <span class="tag">(prices reported by Evo India; some outlets say the launch date/price are not yet officially confirmed)</span></p>
-      <p class="src"><a href="https://www.evoindia.com/article/2027-triumph-tiger-900-unveiled-with-108bhp-and-radar-based-rider-aids">Evo India</a></p>
+      <h2>Electric two-wheeler table reshuffles: Bajaj 2nd, Ola slips to 6th</h2>
+      <p>November 2026 e-2W numbers show Bajaj Chetak at ~52,400 units (up ~95% YoY) in second behind TVS, Ather at ~32,800 (up ~48%) with share easing to 14.7%, and Ola Electric falling to sixth at ~8,800 units. FY-to-date e-2W registrations are up ~72% YoY. <span class="tag">(sales trackers; unit figures vary slightly by source)</span></p>
+      <p class="src"><a href="https://evindia.online/news/ev-2-wheeler-sales-november-2026-india">EV India</a></p>
     </article>
     <article>
-      <h2>Tata Safari EV expected around 25 December</h2>
-      <p>ZigWheels reports Tata&rsquo;s Safari EV &mdash; the brand&rsquo;s first three-row EV, expected with 65/75kWh packs and a ~&#8377;22&ndash;30&nbsp;lakh price &mdash; is slated to launch around 25&nbsp;December. Separately, Tata has signed a reported &#8377;4,000&nbsp;crore MoU with Gujarat for new capacity at its Sanand plant. <span class="tag">(launch date not officially confirmed by Tata; sources conflict between Dec 2026 and 2027)</span></p>
+      <h2>TVS unveils TR300R, a rally-styled Apache RTX 300</h2>
+      <p>TVS showed the TR300R on 13&nbsp;December &mdash; a rally-oriented version of its Apache RTX 300 adventure platform. Full India pricing and on-sale timing weren&rsquo;t confirmed at unveil. <span class="tag">(unveiled; price/launch date TBA)</span></p>
       <p class="src"><a href="https://www.zigwheels.com/news">ZigWheels</a></p>
     </article>
   </section>
 
   <div class="archive">
     <strong>Past editions:</strong>
-    <span id="archive-list"><a href="archive/2026-12-19.html">19 Dec</a><a href="archive/2026-12-18.html">18 Dec</a><a href="archive/2026-12-17.html">17 Dec</a><a href="archive/2026-12-16.html">16 Dec</a><a href="archive/2026-12-15.html">15 Dec</a><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+    <span id="archive-list"><a href="archive/2026-12-20.html">20 Dec</a><a href="archive/2026-12-19.html">19 Dec</a><a href="archive/2026-12-18.html">18 Dec</a><a href="archive/2026-12-17.html">17 Dec</a><a href="archive/2026-12-16.html">16 Dec</a><a href="archive/2026-12-15.html">15 Dec</a><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
   </div>
 
   <footer>Compiled by Claude &middot; updated daily</footer>
