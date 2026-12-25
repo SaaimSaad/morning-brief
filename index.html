@@ -78,84 +78,79 @@
     <h1>The Morning Brief</h1>
     <div class="dateline">
       <span>Bengaluru</span>
-      <span id="edition-date">Thursday, 24 December 2026</span>
+      <span id="edition-date">Friday, 25 December 2026</span>
       <span>For Odin</span>
     </div>
   </header>
 
-  <p class="lead">Anthropic ships Claude Opus&nbsp;5.6 &mdash; its new flagship at the same $4/$20 per-million pricing as Opus&nbsp;5.5, with a 1M-token context and a top-of-table intelligence score &mdash; capping a December in which a new frontier model landed almost every week.</p>
+  <p class="lead">Frontier AI goes offensive: new reporting has Anthropic, OpenAI and Google all shipping models that can find and exploit software flaws &mdash; OpenAI&rsquo;s GPT-6.2 &ldquo;Cyber&rdquo; reportedly executing arbitrary code against Chrome in 82.7% of one benchmark&rsquo;s trials &mdash; even as a fake-&ldquo;skills&rdquo; campaign floods an AI coding-agent directory with ~10,000 malicious entries, pushing agent supply-chain security to the front of the queue.</p>
 
   <section>
     <div class="section-title">AI &amp; LLMs</div>
     <article>
-      <h2>Anthropic releases Claude Opus 5.6, its new flagship</h2>
-      <p>Opus&nbsp;5.6 went live on 21&nbsp;December and is listed as generally available on Google Cloud with a 1,000,000-token context window and up to 128,000 output tokens. Pricing is unchanged from Opus&nbsp;5.5 at $4&nbsp;/&nbsp;$20 per million input/output tokens; third-party trackers put its Artificial Analysis Intelligence Index around&nbsp;65, ahead of GPT-6.3&nbsp;Astra (~61) and Gemini&nbsp;4&nbsp;Neon (~59). Sonnet&nbsp;5.6, out the same week, is now the default for free Claude users. <span class="tag">(official; released 21 Dec &mdash; benchmark figures are third-party)</span></p>
-      <p class="src"><a href="https://docs.cloud.google.com/gemini/platform/models/partner-models/claude/opus-5-6">Google Cloud docs</a></p>
+      <h2>Frontier labs ship cyber-capable models &mdash; and the safety claims alongside</h2>
+      <p>Anthropic, OpenAI and Google all released models this week with sharply stronger offensive-security abilities. OpenAI&rsquo;s GPT-6.2&nbsp;&ldquo;Cyber&rdquo; reportedly achieved arbitrary code execution against Chrome in 82.7% of ExploitBench&nbsp;PLUS cases versus 63.5% for Google&rsquo;s new Gemini&nbsp;Titanium security model; Anthropic paired its launch with a revised Claude constitution adding anti-misuse guardrails. Treat the exact figures as vendor/benchmark claims, not independent results. <span class="tag">(reported; benchmark figures not independently verified)</span></p>
+      <p class="src"><a href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">The Hacker News</a></p>
     </article>
     <article>
-      <h2>A new frontier model almost every week in December</h2>
-      <p>Around Opus&nbsp;5.6, the month also brought OpenAI&rsquo;s GPT-6.3&nbsp;Astra (11&nbsp;Dec), a new mid-price Google model (Gemini&nbsp;Helium), and cheap open-weight entrants &mdash; Prime Intellect&rsquo;s MIT-licensed INTELLECT-4 (284B total / ~13B active, 18&nbsp;Dec) and Tencent&rsquo;s Hy4.1&nbsp;Flash, which it says roughly matches its larger model at about a twelfth of the cost. <span class="tag">(multiple sources; December roundup)</span></p>
-      <p class="src"><a href="https://beevr.ai/blog/ai-model-releases-december-2026">BeevR release tracker</a></p>
+      <h2>Agent supply chain under attack: ~10,000 fake &ldquo;skills&rdquo; planted</h2>
+      <p>A campaign reportedly flooded an AI coding-agent skills directory with roughly 10,000 malicious entries built to exfiltrate data &mdash; a direct hit on the plug-in/skill model that agentic tools rely on. In the same cycle, Palo Alto Networks agreed to buy Terra Security (AI agents that simulate attacks to surface flaws) for a reported ~$550M. If you&rsquo;re eyeing AI inside an MBD toolchain, the supply-chain trust question is now the hard part. <span class="tag">(newsletter-reported; single aggregator source)</span></p>
+      <p class="src"><a href="https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and">Rio Rundown (newsletter)</a></p>
     </article>
     <article>
-      <h2>Release gaps now measured in weeks, not months</h2>
-      <p>Axios reported (12&nbsp;Dec) that the interval between frontier models has compressed from months to weeks, with labs crediting automated AI research that increasingly designs and runs its own experiments. The practical read for applying LLMs in an engineering workflow: model churn is now faster than most tool-qualification or procurement cycles. <span class="tag">(reported via Axios)</span></p>
-      <p class="src"><a href="https://cryptobriefing.com/ai-labs-release-models-in-weeks/">Crypto Briefing (Axios)</a></p>
+      <h2>Open-weight cadence continues: GLM-5.4 and Mistral&rsquo;s Nano/Flash</h2>
+      <p>Z.ai released the multimodal GLM-5.4 (now serveable locally via vLLM) and Mistral put out two new open-weight models, Mistral&nbsp;5 Nano and Flash, tuned for agentic and coding workloads. The cheap-and-open end of the market keeps moving in step with the frontier &mdash; useful if you want a model you can run and qualify in-house rather than call over an API. <span class="tag">(newsletter-reported)</span></p>
+      <p class="src"><a href="https://samonai.substack.com/p/ai-brief-december-24-2026">Sam on AI (newsletter)</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">Automotive &amp; MBD</div>
-    <p class="tag" style="margin-bottom:16px;">Fresh pure-AUTOSAR and ISO&nbsp;26262 news was thin into year-end; the live threads are autonomy rollouts and the run-up to CES&nbsp;2027 (opens 6&nbsp;Jan). What actually moved:</p>
+    <p class="tag" style="margin-bottom:16px;">Fresh pure-AUTOSAR R-release and ISO&nbsp;26262 news stayed quiet over the holidays; the live threads are China&rsquo;s mandatory ADAS rule landing in a week and the CES&nbsp;2027 run-up (opens 6&nbsp;Jan). What matters:</p>
     <article>
-      <h2>HERE and NVIDIA fold live maps into the Alpamayo driving stack</h2>
-      <p>The two expanded their partnership (mid-December) to give OEMs a pre-integrated package: HERE&rsquo;s lane-level map and live traffic data feeding NVIDIA&rsquo;s Alpamayo reasoning-based driving stack on the Hyperion platform, backed by the NVIDIA&nbsp;Halos safety system. No vehicle, launch date or automation level was named; a demo is slated for CES&nbsp;2027. <span class="tag">(official; CES 2027 demo planned)</span></p>
-      <p class="src"><a href="https://www.autocarpro.in/news/here-technologies-and-nvidia-expand-automated-driving-collaboration-136630">Autocar Professional</a></p>
+      <h2>China&rsquo;s first mandatory L2 ADAS standard takes effect 1 January</h2>
+      <p>GB&nbsp;47955-2026, the country&rsquo;s first compulsory safety code for L2 combined driver-assistance, comes into force on 1&nbsp;January&nbsp;2027. It covers three system classes (single-lane, multi-lane and navigation-assisted driving) and sets baseline requirements on driver monitoring, event data logging and manufacturer accountability &mdash; aligned with UN&nbsp;R171 but more detailed &mdash; with compliance judged through track tests, road trials and document audits. A concrete read on how a regulator turns an ADAS safety case into type-approval. <span class="tag">(official; effective 1 Jan 2027)</span></p>
+      <p class="src"><a href="https://autonews.gasgoo.com/articles/news/china-issues-first-mandatory-national-standard-for-l2-combined-driving-assistance-effective-january-2075588167955427329">Gasgoo</a></p>
     </article>
     <article>
-      <h2>Mercedes opens Early Access for point-to-point MB.Drive Assist Pro</h2>
-      <p>Mercedes-Benz began a December Early Access Program for MB.Drive&nbsp;Assist&nbsp;Pro, a point-to-point driver-assistance system, in select California cities ahead of a wider US rollout. It stays an SAE&nbsp;Level&nbsp;2+ feature requiring continuous driver supervision &mdash; the gap between &ldquo;hands-off&rdquo; marketing and the safety-case reality is worth watching. <span class="tag">(official; Early Access, Dec 2026)</span></p>
-      <p class="src"><a href="https://www.autoconnectedcar.com/2026/11/autonomous-self-driving-vehicle-news-mercedes-benz-tier-iv-aeye-rivian-sonatus-forvia-hella/">Auto Connected Car</a></p>
+      <h2>CES 2027 preview: Valeo unveils an &ldquo;agentic&rdquo; car</h2>
+      <p>Valeo will show &ldquo;Valeo&nbsp;Agentics&rdquo; at CES (6&ndash;9&nbsp;Jan), which it bills as a world-first agentic vehicle that reads its context in real time and acts without pre-coded scenarios &mdash; demoed on parked-car cases like a child or pet left inside, smoke detected, or a break-in nearby. The pitch is embedded intelligence fusing sensors, lighting and interfaces rather than a fixed rule set. <span class="tag">(official; announced 16 Dec, CES demo)</span></p>
+      <p class="src"><a href="https://www.ideal-investisseur.fr/en/stock-news/valeo-to-unveil-at-ces-2027-a-car-capable-of-reacting-in-real-time-to-unforeseen-situations/31914.html">Id&eacute;al Investisseur</a></p>
     </article>
     <article>
-      <h2>Tesla starts paid Cybercab rides in Miami; an empty one crashes near Austin</h2>
-      <p>Tesla began commercial driverless ride-hailing with its two-seat Cybercab in Miami on 10&nbsp;December at introductory $5 flat fares. In the same stretch an unoccupied Cybercab struck a roadside barrier in Round Rock, near Austin &mdash; a reminder that validation of these systems is still playing out in public. <span class="tag">(reported mid-December)</span></p>
-      <p class="src"><a href="https://www.autoconnectedcar.com/2026/12/autonomous-self-driving-vehicle-news-tesla-cpuc-humble-robotics-tensor-vinfast-tier-iv-suzuyo-helm-ai/">Auto Connected Car</a></p>
-    </article>
-    <article>
-      <h2>Aptiv&rsquo;s PRISM aims at mapless, safety-validated ADAS</h2>
-      <p>Aptiv unveiled PRISM (24&nbsp;Nov), a next-gen ADAS platform it says removes the need for an HD map while still meeting automotive-grade safety validation &mdash; relevant if you&rsquo;re tracking how perception stacks are argued through a functional-safety case. <span class="tag">(official; 24 Nov)</span></p>
-      <p class="src"><a href="https://www.just-auto.com/newsletters/aptiv-introduces-new-adas-platform">just-auto</a></p>
+      <h2>Elektrobit heads to CES with safety-grade SDV software</h2>
+      <p>Continental&rsquo;s Elektrobit will showcase software for software-defined vehicles at CES&nbsp;2027 &mdash; approaches to help OEMs modernise existing E/E architectures while moving to SDV platforms. Directly adjacent to the AUTOSAR Classic-to-Adaptive migration path, and a supplier worth tracking for anyone moving toward OEM-side controls. <span class="tag">(official; CES 2027 preview)</span></p>
+      <p class="src"><a href="https://www.prnewswire.com/news-releases/elektrobit-to-showcase-advances-in-software-defined-intelligent-mobility-at-ces-2027-302955937.html">PR Newswire</a></p>
     </article>
   </section>
 
   <section>
     <div class="section-title">India &middot; Cars &amp; Bikes</div>
     <article>
-      <h2>January 2027 price hikes now confirmed across almost every brand</h2>
-      <p>Tata (up to &#8377;35,000), Maruti Suzuki and Hyundai (up to &#8377;30,000 each), Mahindra (up to 3.5%, ~1.5% average) and Kia (up to 2%) have all confirmed increases from 1&nbsp;January citing input costs; BMW, Mercedes-Benz, Audi and &Scaron;koda are also on the list. If you&rsquo;re buying, an invoice before year-end still beats the hike &mdash; though whether a December booking locks the old price is down to the dealer. <span class="tag">(official brand announcements)</span></p>
+      <h2>Mid-December e-scooter standings: TVS runs away, Ola slides to 7th</h2>
+      <p>First-half-December retail registrations put TVS first (~26,131 units), ahead of Bajaj Chetak (~20,926), Ather (~15,278) and Hero Vida (~11,072); BGauss (~3,372) edged past Ola Electric (~3,247), which fell to seventh after raising prices &#8377;4,000&ndash;30,000 from 13&nbsp;December. The pure-EV two-wheeler segment was up roughly 98% year on year for the month. <span class="tag">(retail/Vahan trackers, 1&ndash;15 Dec)</span></p>
+      <p class="src"><a href="https://evindia.online/news/mid-december-2026-ev-2-wheeler-sales-india">EV India</a></p>
+    </article>
+    <article>
+      <h2>November retail: two-wheelers +28%, EV cars +160% year on year</h2>
+      <p>Shriram Finance&rsquo;s bulletin puts November&nbsp;2026 two-wheeler retail sales up 28% YoY at ~3.31&nbsp;million units, with electric car sales up about 160% to 33,403 units. Pure electric two-wheeler registrations held near 2.17&nbsp;lakh for the month &mdash; roughly double a year earlier. <span class="tag">(industry data)</span></p>
+      <p class="src"><a href="https://www.autocarpro.in/news/india-two-wheeler-retail-sales-rise-28-percent-in-november-ev-car-sales-up-160-percent-shriram-finance-136436">Autocar Professional</a></p>
+    </article>
+    <article>
+      <h2>India closes a record EV year &mdash; and legacy brands are driving it</h2>
+      <p>2026 is set to be India&rsquo;s best EV year yet, but the momentum is increasingly with incumbents: Tata and Mahindra dominate electric cars while TVS, Bajaj, Ather and Hero lead two-wheelers &mdash; even as speed bumps (charging, price pressure, Ola&rsquo;s slide) persist. <span class="tag">(year-end analysis)</span></p>
+      <p class="src"><a href="https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist">YourStory</a></p>
+    </article>
+    <article>
+      <h2>Reminder: near-universal price hikes land in a week</h2>
+      <p>From 1&nbsp;January, Tata (up to &#8377;35,000), Maruti and Hyundai (up to &#8377;30,000 each), Mahindra (~1.5% avg) and Kia (up to 2%) raise prices on input costs, with BMW, Mercedes, Audi and &Scaron;koda also on the list. If you&rsquo;re buying, an invoice before year-end still beats the hike &mdash; whether a December booking locks the old price is down to the dealer. <span class="tag">(official brand announcements)</span></p>
       <p class="src"><a href="https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626">Autocar India</a></p>
-    </article>
-    <article>
-      <h2>Year-end launch burst: Honda&rsquo;s first India-built EV and a brand-new marque</h2>
-      <p>Honda launched the Alpha, its first India-built electric SUV, on 2&nbsp;December; JSW debuted as a car brand with the Combat PHEV; and the Volkswagen Virtus facelift rounded out a busy month. <span class="tag">(launched; early December)</span></p>
-      <p class="src"><a href="https://www.ibtimes.com.au/india-new-car-launches-december-2026-1879911">IBTimes</a></p>
-    </article>
-    <article>
-      <h2>India closes a record EV year &mdash; roughly 1 in 10 new vehicles electric</h2>
-      <p>EVs made up about 11% of vehicles sold in 2026, up ~50% year on year. Vahan data show electric two-wheeler registrations of ~20.2&nbsp;lakh for Jan&ndash;Nov (+63%) and electric cars up 86.6% to ~3.23&nbsp;lakh; TVS, Bajaj, Ather and Hero took 76% of e-2W volume, while Tata and Mahindra dominated electric cars. <span class="tag">(industry/Vahan data, Jan&ndash;Nov)</span></p>
-      <p class="src"><a href="https://asianews.network/evs-account-for-1-in-every-10-vehicles-sold-in-india-sales-jump-50-in-2026/">Asia News Network</a></p>
-    </article>
-    <article>
-      <h2>New electric scooters: Ola S1Z, Motovolt URBN X, Yamaha EC-06</h2>
-      <p>Ola launched the S1Z at an introductory &#8377;79,999; Motovolt&rsquo;s URBN&nbsp;X arrived at a &#8377;57,999 introductory price as a licence-free low-speed model; and Yamaha&rsquo;s EC-06 landed at &#8377;1.67&nbsp;lakh. On ICE, Royal Enfield&rsquo;s Himalayan&nbsp;750 (bookings from ~&#8377;4.89&nbsp;lakh) remains the two-wheeler headline of the year. <span class="tag">(launched; prices ex-showroom)</span></p>
-      <p class="src"><a href="https://newsable.asianetnews.com/business/ola-electric-s1z-scooter-launched-at-rs-79-999-deliveries-in-2026-articleshow-glsgi1m">Asianet Newsable</a></p>
     </article>
   </section>
 
   <div class="archive">
     <strong>Past editions:</strong>
-    <span id="archive-list"><a href="archive/2026-12-24.html">24 Dec</a><a href="archive/2026-12-23.html">23 Dec</a><a href="archive/2026-12-22.html">22 Dec</a><a href="archive/2026-12-21.html">21 Dec</a><a href="archive/2026-12-20.html">20 Dec</a><a href="archive/2026-12-19.html">19 Dec</a><a href="archive/2026-12-18.html">18 Dec</a><a href="archive/2026-12-17.html">17 Dec</a><a href="archive/2026-12-16.html">16 Dec</a><a href="archive/2026-12-15.html">15 Dec</a><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+    <span id="archive-list"><a href="archive/2026-12-25.html">25 Dec</a><a href="archive/2026-12-24.html">24 Dec</a><a href="archive/2026-12-23.html">23 Dec</a><a href="archive/2026-12-22.html">22 Dec</a><a href="archive/2026-12-21.html">21 Dec</a><a href="archive/2026-12-20.html">20 Dec</a><a href="archive/2026-12-19.html">19 Dec</a><a href="archive/2026-12-18.html">18 Dec</a><a href="archive/2026-12-17.html">17 Dec</a><a href="archive/2026-12-16.html">16 Dec</a><a href="archive/2026-12-15.html">15 Dec</a><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
   </div>
 
   <footer>Compiled by Claude &middot; updated daily</footer>
