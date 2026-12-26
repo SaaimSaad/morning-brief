@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Saturday, 26 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">AI and the car keep converging on the toolchain: Qualcomm has closed its buy of aiMotive from Stellantis, folding the firm&rsquo;s simulation and AI development tools into Snapdragon&nbsp;Ride to compress the gap between ADAS development and production &mdash; even as Google sustains a near-weekly model cadence, shipping Gemini&nbsp;Helium at the same price as Hydrogen but faster and cheaper to run.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Google ships Gemini Helium &mdash; cheaper, faster, built to run as a subagent</h2>
+      <p>Google launched Gemini&nbsp;Helium on 18&nbsp;December as a faster, lower-cost replacement for Gemini&nbsp;Hydrogen at the same price: a reported $1.50/$7.50 per million input/output tokens and ~251&nbsp;tokens/sec, available via the Gemini&nbsp;API, AI&nbsp;Studio and Antigravity. It&rsquo;s pitched as an execution &ldquo;subagent&rdquo; under a larger planner model, with Google&rsquo;s internal coding tests claiming developers reverted its edits 40% less often. <span class="tag">(official; vendor benchmark)</span></p>
+      <p class="src"><a href="https://venturebeat.com/ai/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second">VentureBeat</a></p>
+    </article>
+    <article>
+      <h2>Gemini Decision 2: a model that outputs calibrated probabilities per option</h2>
+      <p>Google also pushed out Gemini&nbsp;Decision&nbsp;2 on 15&nbsp;December (a month after Decision&nbsp;1), a decision-focused model that exposes a probability value for each candidate choice via the API rather than only free text &mdash; useful where you need a ranked, quantified answer. Google claims a 13-point gain on its internal &ldquo;Decision&nbsp;Index.&rdquo; <span class="tag">(reported; vendor metric, not independently verified)</span></p>
+      <p class="src"><a href="https://cryptobriefing.com/google-launches-gemini-decision-2/">Crypto Briefing</a></p>
+    </article>
+    <article>
+      <h2>Anthropic&rsquo;s Opus/Sonnet 5.6 gate some requests &mdash; and can quietly break older apps</h2>
+      <p>Claude Opus&nbsp;5.6 and Sonnet&nbsp;5.6 (released 21&nbsp;December, same price as 5.5) now refuse a class of requests Anthropic deems dangerous, and reporting notes apps built on earlier Claude versions can break when switched over &mdash; sometimes with an older model answering instead. Anthropic frames it as limiting misuse; critics argue capability-gating concentrates power in the big labs. <span class="tag">(reported)</span></p>
+      <p class="src"><a href="https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html">Yahoo Finance</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <p class="tag" style="margin-bottom:16px;">Pure-AUTOSAR and ISO&nbsp;26262 R-release news stayed quiet over the holidays. The live threads: Qualcomm&rsquo;s aiMotive close, the CES&nbsp;2027 run-up (6&ndash;9&nbsp;Jan) and China&rsquo;s mandatory L2 ADAS standard taking effect 1&nbsp;Jan.</p>
+    <article>
+      <h2>Qualcomm closes aiMotive buy &mdash; simulation + AI dev tools fold into Snapdragon Ride</h2>
+      <p>Qualcomm completed its acquisition of Hungarian automated-driving firm aiMotive from Stellantis (announced 15&nbsp;December; terms undisclosed), pairing aiMotive&rsquo;s simulation and AI development tooling with the Snapdragon&nbsp;Ride ADAS platform to shorten the path from development to production. Stellantis retains access to the tools for its next-gen vehicles. A direct read on where ADAS toolchains and MBD-style workflows are consolidating. <span class="tag">(official; 15 Dec)</span></p>
+      <p class="src"><a href="https://www.autocarpro.in/news/qualcomm-completes-acquisition-of-aimotive-from-stellantis-136593">Autocar Professional</a></p>
+    </article>
+    <article>
+      <h2>CES 2027 (6&ndash;9 Jan): &ldquo;physical AI&rdquo; and 19 vehicle-tech honorees</h2>
+      <p>The CES&nbsp;2027 automotive run-up is framed around &ldquo;physical AI,&rdquo; with a Waymo co-CEO keynote (5&nbsp;Jan), Nvidia pushing DRIVE&nbsp;Hyperion&nbsp;10 (targeting L2++ to L4) plus its Alpamayo driving-reasoning model, a Mobileye business outlook, and 19 vehicle-tech innovation honorees. The direction of travel is away from rule-based ADAS toward learned, reasoning-based driving stacks. <span class="tag">(preview; event 6&ndash;9 Jan 2027)</span></p>
+      <p class="src"><a href="https://physicalailab.io/en/ces-2027-autonomous-vehicles-mobility-innovation-awards/">Physical AI Lab</a></p>
+    </article>
+    <article>
+      <h2>Functional safety for AI: ISO/PAS&nbsp;8800 in play as ISO&nbsp;26262&rsquo;s third edition looms</h2>
+      <p>With AI moving into the safety path, ISO/PAS&nbsp;8800 &mdash; functional safety for AI in road vehicles &mdash; is designed to sit alongside ISO&nbsp;26262 and ISO&nbsp;21448 (SOTIF), and ISO&rsquo;s planned third edition of 26262 (targeted 2027) is expected to fold in AI-specific requirements. The open tension for an MBD team: 26262 assumes deterministic, traceable behaviour that LLM-based components don&rsquo;t offer. <span class="tag">(standards context; PAS 8800 published, 26262 3rd ed. in progress)</span></p>
+      <p class="src"><a href="https://www.sgs.com/en/news/2025/04/safeguards-04625-introducing-iso-pas-8800-functional-safety-for-ai-in-road-vehicles">SGS</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Bajaj refreshes the Pulsar NS125 &mdash; 5-inch TFT with Google Maps mirroring</h2>
+      <p>The updated Pulsar&nbsp;NS125 launched on 23&nbsp;December, priced from &#8377;1,00,271 (Standard) to &#8377;1,10,696 (Premium, ex-showroom Delhi). The headline change is a new 5-inch TFT cluster with Google&nbsp;Maps mirroring; the 124.59cc engine and mechanicals carry over unchanged, and the base variant still skips single-channel ABS. <span class="tag">(official; 23 Dec)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/bike-news/updated-bajaj-pulsar-ns125-launched-from-rs-1-lakh-441663">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Tata Safari EV: still no confirmed launch or price</h2>
+      <p>Despite aggregator listings pointing to a late-December date, there is no official Tata launch or ex-showroom price yet. Expectations cluster around &#8377;22.5&ndash;32&nbsp;lakh for a three-row EV on the acti.ev+ platform with RWD/AWD and 65&ndash;80&nbsp;kWh battery options; timing estimates span December&nbsp;2026 to early 2027. <span class="tag">(rumour/expected &mdash; not officially launched)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/cars/tata/safari-ev">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>Renault Bigster expected to close out the year</h2>
+      <p>The Bigster is widely listed for a 31&nbsp;December launch at roughly &#8377;12&nbsp;lakh (1.3L petrol, manual), though Renault hasn&rsquo;t officially confirmed the date. It would slot in as Renault&rsquo;s larger C-segment SUV for the Indian market. <span class="tag">(expected; date not brand-confirmed)</span></p>
+      <p class="src"><a href="https://www.carwale.com/news/new-car-launches-in-india-in-december-2026/">CarWale</a></p>
+    </article>
+    <article>
+      <h2>Buyer&rsquo;s note: price hikes land 1 January</h2>
+      <p>From 1&nbsp;January, Tata (up to &#8377;35,000), Maruti and Hyundai (up to &#8377;30,000 each), Mahindra (~1.5% avg) and Kia (up to 2%) raise prices on input costs, with BMW, Mercedes, Audi and &Scaron;koda also on the list. If you&rsquo;re buying, an invoice before year-end still beats the hike &mdash; whether a December booking locks the old price is down to the dealer. <span class="tag">(official brand announcements)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-26.html">26 Dec</a><a href="archive/2026-12-25.html">25 Dec</a><a href="archive/2026-12-24.html">24 Dec</a><a href="archive/2026-12-23.html">23 Dec</a><a href="archive/2026-12-22.html">22 Dec</a><a href="archive/2026-12-21.html">21 Dec</a><a href="archive/2026-12-20.html">20 Dec</a><a href="archive/2026-12-19.html">19 Dec</a><a href="archive/2026-12-18.html">18 Dec</a><a href="archive/2026-12-17.html">17 Dec</a><a href="archive/2026-12-16.html">16 Dec</a><a href="archive/2026-12-15.html">15 Dec</a><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
