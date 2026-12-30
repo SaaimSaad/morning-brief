@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Wednesday, 30 December 2026</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">A quiet holiday week, so the item that matters most to an OEM-bound controls engineer is a concrete regulatory one: Germany&rsquo;s KBA has cleared Audi and VW&rsquo;s Cariad to test Level&nbsp;4 (eyes-off) driving on the Autobahn at up to 130&nbsp;km/h &mdash; but it is a testing permit only, with a 120-second driver take-back window, and a production system would still need a separate approval.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>Google&rsquo;s Gemini Helium bets on efficiency: Hydrogen-level intelligence, 40%+ fewer output tokens</h2>
+      <p>Released 18&nbsp;December, Google&rsquo;s mid-tier Helium matches predecessor Gemini&nbsp;Hydrogen&rsquo;s top intelligence score at the default thinking setting while emitting more than 40% fewer output tokens, at unchanged pricing (&#36;1.50 / &#36;7.50 per million input/output tokens, 1M-token context). Google also claims coding turns up to 2&times; faster and 20&ndash;30% lower live-coding cost &mdash; vendor figures; independent testers warn savings are workload-dependent and that high-reasoning use can raise cost per completed task. <span class="tag">(official release; efficiency claims vendor-reported)</span></p>
+      <p class="src"><a href="https://thenewstack.io/google-gemini-helium-model/">The New Stack</a></p>
+    </article>
+    <article>
+      <h2>Anthropic&rsquo;s near-monthly cadence continues: Claude Opus 5.6 and Sonnet 5.6 reported</h2>
+      <p>Model trackers list Anthropic shipping Claude&nbsp;Opus&nbsp;5.6 and Sonnet&nbsp;5.6 around 21&nbsp;December, continuing a shift from roughly quarterly releases in 2025 to almost monthly through 2026. The exact date is tracker-sourced here rather than taken from a dated Anthropic post, so treat it as reported. <span class="tag">(reported; date unconfirmed)</span></p>
+      <p class="src"><a href="https://www.theregister.com/a/5298448">The Register</a></p>
+    </article>
+    <article>
+      <h2>Otherwise a quiet, pre-CES week for frontier models</h2>
+      <p>No major frontier launch in the last 48&nbsp;hours; December&rsquo;s cluster (Google Helium, OpenAI&rsquo;s latest flagship, Anthropic&rsquo;s 5.6 line) is already behind us. The next wave is likely at CES&nbsp;2027 (6&ndash;9&nbsp;January), where the framing is &ldquo;physical AI&rdquo; &mdash; robotics and driving stacks &mdash; rather than chatbots. <span class="tag">(context)</span></p>
+      <p class="src"><a href="https://counterpointresearch.com/en/insights/key-trends-and-expectations-from-ces-2027">Counterpoint Research</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <p class="tag" style="margin-bottom:16px;">Pure-AUTOSAR and ISO&nbsp;26262 tooling stayed quiet over the holidays &mdash; no new standard or tool release in the window. The live threads are regulatory milestones for highway autonomy and the CES&nbsp;2027 run-up.</p>
+    <article>
+      <h2>Germany&rsquo;s KBA clears Audi and Cariad for Level&nbsp;4 Autobahn testing at up to 130&nbsp;km/h</h2>
+      <p>Reported 22&nbsp;December: the federal motor authority granted Audi and VW software unit Cariad a permit to test Level&nbsp;4 (eyes-off) driving on German motorways at up to 130&nbsp;km/h, with the driver take-back window capped at 120&nbsp;seconds. Both stress it is a testing permit only &mdash; &ldquo;not yet clearance for regular customer operation&rdquo; &mdash; and a production system would need fresh approval. A concrete marker of the regulatory and functional-safety bar for high-speed automated driving. <span class="tag">(official permit; testing only)</span></p>
+      <p class="src"><a href="https://www.just-auto.com/news/audi-cariad-cleared-level-4-germany/">just-auto</a></p>
+    </article>
+    <article>
+      <h2>HERE and NVIDIA fold live maps into a reasoning-based driving stack (Alpamayo)</h2>
+      <p>Announced 16&nbsp;December: HERE&rsquo;s lane-level live map feeds NVIDIA&rsquo;s Alpamayo stack &mdash; which pairs scene understanding with &ldquo;chain-of-causation&rdquo; reasoning to handle rare scenarios and explain its decisions &mdash; running on Hyperion hardware with the Halos safety system, to be demoed at CES&nbsp;2027. S&amp;P frames it as commoditising autonomy and shifting value away from OEMs&rsquo; in-house stacks; learned, reasoning-based driving is a different validation problem than classical MIL/SIL flows. <span class="tag">(collaboration + demo; not shipping)</span></p>
+      <p class="src"><a href="https://autotechinsight.spglobal.com/news/5286978/nvidia-alpamayo-democratizes-autonomy-and-shifts-value-away-from-in-house-stacks">S&amp;P Global Mobility</a></p>
+    </article>
+    <article>
+      <h2>CES 2027 run-up: Bosch&ndash;Microsoft in-car AI, a highway L3 &ldquo;Atlas Ultra,&rdquo; Tier&nbsp;IV open-source AD; Stellantis pulls out</h2>
+      <p>Ahead of CES&nbsp;2027 (6&ndash;9&nbsp;Jan), Bosch and Microsoft will demo Ally.Cockpit, pairing an onboard model with cloud AI and intended eventually to reach navigation, ADAS and vehicle-motion functions; Bosch is also showing Atlas&nbsp;Ultra for highway-speed Level&nbsp;3, while Tier&nbsp;IV brings an open-source autonomous-driving stack. Stellantis has withdrawn from the show, cancelling a planned CEO keynote and reveals. <span class="tag">(event preview; 6&ndash;9 Jan 2027)</span></p>
+      <p class="src"><a href="https://us.bosch-press.com/pressportal/us/en/press-release-33216.html">Bosch Media Service</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Across-the-board car price hikes land in two days &mdash; and Tata&rsquo;s reaches its EVs</h2>
+      <p>From 1&nbsp;January most carmakers raise prices on input and commodity costs. Tata&rsquo;s increase of up to &#8377;35,000 covers its EV range as well as ICE; Hyundai and Maruti&nbsp;Suzuki are each up to about &#8377;30,000, Mahindra up to ~3.5% and JSW&nbsp;MG up to 5%. A December invoice still beats the hike &mdash; whether a booking locks the old price is down to the dealer. <span class="tag">(official brand announcements)</span></p>
+      <p class="src"><a href="https://www.autocarpro.in/news/tata-motors-pv-raises-prices-by-up-to-rs-35000-from-january-2027-136649">Autocar Professional</a></p>
+    </article>
+    <article>
+      <h2>ElectricPe jumps into electric two-wheelers with five scooters from &#8377;40,000</h2>
+      <p>On 23&nbsp;December the EV-charging startup ElectricPe entered manufacturing, launching five e-scooters (Kaido, Xypro, 4ALL, Igris, Drakon) from a claimed &#8377;40,000 starting price. It says it has already sold 15,000+ units through 82 outlets across 56 cities and 10 states, and that the channel is operationally profitable. <span class="tag">(official launch; sales figures company-stated)</span></p>
+      <p class="src"><a href="https://www.autocarpro.in/news/electricpe-enters-india-e-2w-market-hits-channel-profitability-136757">Autocar Professional</a></p>
+    </article>
+    <article>
+      <h2>E-scooters keep climbing: ~1.39&nbsp;million sold Apr&ndash;Nov, on track to cross 2&nbsp;million in FY2027</h2>
+      <p>Electric-scooter wholesales hit about 1.39&nbsp;million in the first eight months of FY2027 (April&ndash;November&nbsp;2026), up ~94% year-on-year and now ~21% of all scooter sales, putting the segment on course to top 2&nbsp;million by March. TVS and Bajaj together hold about 58% of it. <span class="tag">(SIAM wholesale data; full-year figure a projection)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/industry/india-e-scooter-sales-set-to-cross-2-million-mark-in-fy2027-441664">Autocar India</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2026-12-30.html">30 Dec</a><a href="archive/2026-12-29.html">29 Dec</a><a href="archive/2026-12-28.html">28 Dec</a><a href="archive/2026-12-27.html">27 Dec</a><a href="archive/2026-12-26.html">26 Dec</a><a href="archive/2026-12-25.html">25 Dec</a><a href="archive/2026-12-24.html">24 Dec</a><a href="archive/2026-12-23.html">23 Dec</a><a href="archive/2026-12-22.html">22 Dec</a><a href="archive/2026-12-21.html">21 Dec</a><a href="archive/2026-12-20.html">20 Dec</a><a href="archive/2026-12-19.html">19 Dec</a><a href="archive/2026-12-18.html">18 Dec</a><a href="archive/2026-12-17.html">17 Dec</a><a href="archive/2026-12-16.html">16 Dec</a><a href="archive/2026-12-15.html">15 Dec</a><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
