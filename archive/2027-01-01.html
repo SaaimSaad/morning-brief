@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --faded: #6b6b6b;
+    --rule: #d9d4c7;
+    --paper: #f7f4ec;
+    --accent: #8c3b2e;   /* restrained terracotta */
+    --link: #2a4b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .sheet {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+  }
+  /* Masthead */
+  .masthead { text-align: center; border-bottom: 3px double var(--ink); padding-bottom: 14px; }
+  .masthead h1 {
+    font-size: clamp(38px, 8vw, 64px);
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 700;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--faded); margin-top: 10px; flex-wrap: wrap; gap: 6px;
+  }
+  /* Lead line */
+  .lead {
+    font-style: italic; font-size: 19px; text-align: center;
+    margin: 22px 0 30px; color: var(--ink);
+  }
+  /* Sections */
+  section { margin-bottom: 34px; }
+  .section-title {
+    font-size: 13px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px; margin-bottom: 16px;
+  }
+  article { margin-bottom: 16px; }
+  article h2 {
+    font-size: 19px; margin: 0 0 4px; font-weight: 700; line-height: 1.3;
+  }
+  article p { margin: 0 0 4px; }
+  article .src a { color: var(--link); font-size: 13px; text-decoration: none; }
+  article .src a:hover { text-decoration: underline; }
+  .tag { font-size: 11px; color: var(--faded); font-style: italic; }
+  /* Archive */
+  .archive {
+    border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px;
+    font-size: 13px; color: var(--faded);
+  }
+  .archive a { color: var(--link); text-decoration: none; margin-right: 10px; }
+  footer { text-align: center; font-size: 11px; color: var(--faded); margin-top: 40px; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#e8e4d9; --faded:#9a948a; --rule:#3a3732; --paper:#17150f; --accent:#c87458; --link:#7fa8d0; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>The Morning Brief</h1>
+    <div class="dateline">
+      <span>Bengaluru</span>
+      <span id="edition-date">Friday, 1 January 2027</span>
+      <span>For Odin</span>
+    </div>
+  </header>
+
+  <p class="lead">The year opens with an IP fight at the heart of the AI race: the New&nbsp;York&nbsp;Times reports that SpaceX engineers used Anthropic&rsquo;s Claude to help train xAI&rsquo;s Grok &mdash; feeding Claude&rsquo;s answers into Grok in breach of Anthropic&rsquo;s terms &mdash; and that Anthropic cut off SpaceX and Tesla staff access in November; Elon&nbsp;Musk disputes the report.</p>
+
+  <section>
+    <div class="section-title">AI &amp; LLMs</div>
+    <article>
+      <h2>NYT: SpaceX engineers used Claude to help train Grok</h2>
+      <p>The New&nbsp;York&nbsp;Times reported on 30&nbsp;December that SpaceX engineers used Anthropic&rsquo;s Claude to help build xAI&rsquo;s Grok &mdash; comparing the two models&rsquo; answers and, at times, feeding Claude&rsquo;s outputs into Grok (distillation), a practice Anthropic&rsquo;s terms bar for training competing models without written permission. The work reportedly ran for over a year, with staff allegedly routing around access cut-offs via personal accounts and third parties; Anthropic revoked SpaceX and Tesla staff access in November. Musk disputes the report and calls the volume of Claude-derived data &ldquo;microscopic&rdquo;. <span class="tag">(NYT, unnamed sources; Musk denies)</span></p>
+      <p class="src"><a href="https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/">Forbes</a></p>
+    </article>
+    <article>
+      <h2>OpenAI&rsquo;s first consumer AI device slips to spring 2027</h2>
+      <p>Reporting through late December (The&nbsp;Information) puts OpenAI&rsquo;s first hardware device &mdash; built with Jony&nbsp;Ive&rsquo;s LoveFrom &mdash; at a March/April&nbsp;2027 launch, after a planned 2026 reveal was shelved. The debut product is described as a screenless smart speaker with a camera at roughly $200&ndash;300; smart glasses and a lamp are said to be further out. <span class="tag">(report; OpenAI has not confirmed specs or date)</span></p>
+      <p class="src"><a href="https://cryptobriefing.com/openai-device-launch-march-april/">Crypto Briefing</a></p>
+    </article>
+    <article>
+      <h2>No new frontier model over the holidays; CES&nbsp;2027 is the next marker</h2>
+      <p>The last 48&nbsp;hours brought no major model release. December&rsquo;s wave is already set &mdash; Anthropic&rsquo;s Claude&nbsp;Opus&nbsp;5.6 and Sonnet&nbsp;5.6 (21&nbsp;Dec) alongside new models from OpenAI and Google &mdash; and attention now turns to CES&nbsp;2027 (6&ndash;9&nbsp;Jan), where the theme is &ldquo;physical AI&rdquo;: robotics and driving stacks rather than chatbots. <span class="tag">(context)</span></p>
+      <p class="src"><a href="https://finance.yahoo.com/technology/article/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html">Yahoo Finance</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">Automotive &amp; MBD</div>
+    <p class="tag" style="margin-bottom:16px;">Pure&#8209;AUTOSAR and ISO&nbsp;26262 tooling stayed quiet over the holidays (the latest release remains R25&#8209;11). The live thread is the CES&nbsp;2027 run&#8209;up (6&ndash;9&nbsp;Jan), where Tier&nbsp;1 suppliers are pushing learned, &ldquo;agentic&rdquo; perception stacks over hand-coded scenarios &mdash; a different validation problem from classical MIL/SIL.</p>
+    <article>
+      <h2>LG to unveil &ldquo;On:spire&rdquo; integrated AI vehicle platform at CES&nbsp;2027</h2>
+      <p>LG&nbsp;Electronics said on 31&nbsp;December it will show On:spire, an integrated in-vehicle AI solution pairing high-performance compute with ADAS and drawing on its infotainment, telematics and display businesses &mdash; LG&rsquo;s bid to move up from components to a full software-defined-vehicle stack. <span class="tag">(company announcement; full detail at the show)</span></p>
+      <p class="src"><a href="https://en.sedaily.com/business/2026/12/31/lg-electronics-unveils-ai-vehicle-solution-onspire-at-ces">Seoul Economic Daily</a></p>
+    </article>
+    <article>
+      <h2>Aptiv to show Gen&nbsp;8 ADAS radar on indie&nbsp;Semiconductor silicon</h2>
+      <p>At CES&nbsp;2027 Aptiv will present its Gen&nbsp;8 radar family &mdash; a 77&nbsp;GHz line plus a PULSE sensor &mdash; built on indie&nbsp;Semiconductor silicon after roughly five years of joint development. Relevant at the sensor-controls level: it targets cheaper, scalable radar for mainstream ADAS rather than flagship AVs. <span class="tag">(event preview)</span></p>
+      <p class="src"><a href="https://www.autocarpro.in/news/aptiv-gen-8-adas-radar-powered-by-indie-silicon-at-ces-2027-136861">Autocar Professional</a></p>
+    </article>
+    <article>
+      <h2>&ldquo;Agentic&rdquo; driving stacks headline the CES&nbsp;2027 AV previews</h2>
+      <p>Counterpoint&rsquo;s preview and supplier teasers point to AI stacks that interpret surroundings and act without pre-coded scenarios &mdash; Valeo is teasing an &ldquo;Agentics&rdquo; Level&nbsp;4 truck sensor pod and a parked-vehicle demo, with Mobileye, XPeng and NVIDIA (paired with HERE maps) on robotaxi and end-to-end autonomy. For MBD, the move from rule-based to learned, reasoning-based control is the validation story of 2027. <span class="tag">(event previews; demos, not production)</span></p>
+      <p class="src"><a href="https://counterpointresearch.com/en/insights/key-trends-and-expectations-from-ces-2027">Counterpoint Research</a></p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-title">India &middot; Cars &amp; Bikes</div>
+    <article>
+      <h2>Car prices rise across the board from today</h2>
+      <p>Increases take effect on 1&nbsp;January at 16+ carmakers, of up to ~5% or about &#8377;35,000. Tata has the largest rupee hike (up to &#8377;35,000, EVs included); JSW&nbsp;MG up to 5%; Maruti&nbsp;Suzuki and Hyundai up to ~&#8377;30,000; Honda up to &#8377;29,000 across the Amaze, City, Elevate, ZR-V and Alpha&nbsp;EV; BMW up to 3%. Input and commodity costs are the stated reason. <span class="tag">(brand announcements)</span></p>
+      <p class="src"><a href="https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626">Autocar India</a></p>
+    </article>
+    <article>
+      <h2>India crosses 3&nbsp;crore vehicle retails in a calendar year for the first time</h2>
+      <p>FADA says Indian showrooms sold more than 3&nbsp;crore vehicles in calendar&nbsp;2026 &mdash; a first &mdash; with the final tally estimated at 3.3&ndash;3.35&nbsp;crore, up roughly 15%, even before December is counted. SIAM&rsquo;s Jan&ndash;Nov data shows passenger vehicles up 19.9% and two-wheelers up 17.7%, with EV demand surging. <span class="tag">(FADA estimate; December not yet final)</span></p>
+      <p class="src"><a href="https://swarajyamag.com/news-brief/india-buys-over-3-crore-vehicles-in-a-year-for-the-first-time-ev-demand-surges-report">Swarajya</a></p>
+    </article>
+    <article>
+      <h2>Two-wheelers largely skip the January hike</h2>
+      <p>Unlike carmakers, major two-wheeler brands &mdash; Hero, Honda Motorcycle, TVS, Bajaj and Royal&nbsp;Enfield &mdash; had not announced a January&nbsp;2027 increase as of late December, so most bikes and scooters dodge the 1&nbsp;January rise that hit cars. <span class="tag">(as of late Dec; individual brands may still revise)</span></p>
+      <p class="src"><a href="https://sundayguardianlive.com/tech-news/car-bike-price-hikes-in-2027-at-least-16-carmakers-raising-prices-up-to-5-starting-jan-1-check-full-list-luxury-increase-quick-buying-takeaway-more-343388/">Sunday Guardian</a></p>
+    </article>
+  </section>
+
+  <div class="archive">
+    <strong>Past editions:</strong>
+    <span id="archive-list"><a href="archive/2027-01-01.html">01 Jan</a><a href="archive/2026-12-31.html">31 Dec</a><a href="archive/2026-12-30.html">30 Dec</a><a href="archive/2026-12-29.html">29 Dec</a><a href="archive/2026-12-28.html">28 Dec</a><a href="archive/2026-12-27.html">27 Dec</a><a href="archive/2026-12-26.html">26 Dec</a><a href="archive/2026-12-25.html">25 Dec</a><a href="archive/2026-12-24.html">24 Dec</a><a href="archive/2026-12-23.html">23 Dec</a><a href="archive/2026-12-22.html">22 Dec</a><a href="archive/2026-12-21.html">21 Dec</a><a href="archive/2026-12-20.html">20 Dec</a><a href="archive/2026-12-19.html">19 Dec</a><a href="archive/2026-12-18.html">18 Dec</a><a href="archive/2026-12-17.html">17 Dec</a><a href="archive/2026-12-16.html">16 Dec</a><a href="archive/2026-12-15.html">15 Dec</a><a href="archive/2026-12-14.html">14 Dec</a><a href="archive/2026-12-13.html">13 Dec</a><a href="archive/2026-12-12.html">12 Dec</a><a href="archive/2026-12-11.html">11 Dec</a><a href="archive/2026-12-10.html">10 Dec</a><a href="archive/2026-12-09.html">09 Dec</a><a href="archive/2026-12-08.html">08 Dec</a><a href="archive/2026-12-07.html">07 Dec</a><a href="archive/2026-12-06.html">06 Dec</a><a href="archive/2026-12-05.html">05 Dec</a><a href="archive/2026-12-04.html">04 Dec</a><a href="archive/2026-12-03.html">03 Dec</a><a href="archive/2026-12-02.html">02 Dec</a><a href="archive/2026-12-01.html">01 Dec</a><a href="archive/2026-11-30.html">30 Nov</a><a href="archive/2026-11-29.html">29 Nov</a><a href="archive/2026-11-28.html">28 Nov</a><a href="archive/2026-11-27.html">27 Nov</a><a href="archive/2026-11-26.html">26 Nov</a><a href="archive/2026-11-25.html">25 Nov</a><a href="archive/2026-11-24.html">24 Nov</a><a href="archive/2026-11-23.html">23 Nov</a><a href="archive/2026-11-22.html">22 Nov</a><a href="archive/2026-11-21.html">21 Nov</a><a href="archive/2026-11-20.html">20 Nov</a><a href="archive/2026-11-19.html">19 Nov</a><a href="archive/2026-11-18.html">18 Nov</a><a href="archive/2026-11-17.html">17 Nov</a><a href="archive/2026-11-16.html">16 Nov</a><a href="archive/2026-11-15.html">15 Nov</a><a href="archive/2026-11-14.html">14 Nov</a><a href="archive/2026-11-13.html">13 Nov</a><a href="archive/2026-11-12.html">12 Nov</a><a href="archive/2026-11-11.html">11 Nov</a><a href="archive/2026-11-10.html">10 Nov</a><a href="archive/2026-11-09.html">09 Nov</a><a href="archive/2026-11-08.html">08 Nov</a><a href="archive/2026-11-07.html">07 Nov</a><a href="archive/2026-11-06.html">06 Nov</a><a href="archive/2026-11-05.html">05 Nov</a><a href="archive/2026-11-04.html">04 Nov</a><a href="archive/2026-11-03.html">03 Nov</a><a href="archive/2026-11-02.html">02 Nov</a><a href="archive/2026-11-01.html">01 Nov</a><a href="archive/2026-10-31.html">31 Oct</a><a href="archive/2026-10-30.html">30 Oct</a><a href="archive/2026-10-29.html">29 Oct</a><a href="archive/2026-10-28.html">28 Oct</a><a href="archive/2026-10-27.html">27 Oct</a><a href="archive/2026-10-26.html">26 Oct</a><a href="archive/2026-10-25.html">25 Oct</a><a href="archive/2026-10-24.html">24 Oct</a><a href="archive/2026-10-23.html">23 Oct</a><a href="archive/2026-10-22.html">22 Oct</a><a href="archive/2026-10-21.html">21 Oct</a><a href="archive/2026-10-20.html">20 Oct</a></span>
+  </div>
+
+  <footer>Compiled by Claude &middot; updated daily</footer>
+
+</div>
+</body>
+</html>
